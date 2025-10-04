@@ -1,0 +1,85 @@
+district,state,district_total,state_total,district_share_of_state_pct,crime_level
+Ahmedabad City,Gujarat,261,1417,18.419195483415667,Very High
+Ramanagara,Karnataka,239,12556,1.903472443453329,Very High
+Cyberabad Commissionerate,Telangana,5424,15297,35.4579329280251,Very High
+Mysuru City,Karnataka,274,12556,2.1822236381013065,Very High
+Suryapet,Telangana,119,15297,0.7779303131332942,High
+Ranchi,Jharkhand,177,967,18.304033092037226,High
+Hyderabad Commissionerate,Telangana,4436,15297,28.999150160162124,Very High
+Warangal Commissionerate,Telangana,631,15297,4.124991828463098,Very High
+Madurai City,Tamil Nadu,113,2082,5.427473583093179,High
+Alwar,Rajasthan,137,1833,7.474086197490452,High
+Ajmer,Rajasthan,100,1833,5.455537370430987,High
+Ghaziabad,Uttar Pradesh,810,10117,8.006325985964219,Very High
+Malkangiri,Odisha,100,1983,5.0428643469490675,High
+Jamshedpur,Jharkhand,115,967,11.892450879007239,High
+NTR,Andhra Pradesh,156,2341,6.663818880820162,High
+West,Delhi,144,685,21.021897810218977,High
+Khammam Commissionerate,Telangana,237,15297,1.5493233967444597,Very High
+Hubballi Dharwad City,Karnataka,343,12556,2.7317617075501754,Very High
+Aligarh,Uttar Pradesh,154,10117,1.5221903726401107,High
+Hoshiarpur,Punjab,101,697,14.49067431850789,High
+Bulandshahar,Uttar Pradesh,312,10117,3.083918157556588,Very High
+Siddipet Commissionerate,Telangana,246,15297,1.6081584624436165,Very High
+Prayagraj,Uttar Pradesh,891,10117,8.806958584560642,Very High
+Pimpri Chinchwad City,Maharashtra,214,8249,2.594253848951388,Very High
+Total Districts,Total Districts,65893,65893,100.0,Very High
+Beed,Maharashtra,114,8249,1.381985695235786,High
+Nizamabad Commissionerate,Telangana,134,15297,0.875988755965222,High
+Visakhapatnam,Andhra Pradesh,621,2341,26.527125160187953,Very High
+Kamareddy,Telangana,295,15297,1.928482709027914,Very High
+Jalna,Maharashtra,121,8249,1.4668444659958784,High
+Mumbai Commr.,Maharashtra,4724,8249,57.26754758152504,Very High
+Bhadradri Kothagudem,Telangana,117,15297,0.764855854089037,High
+Dehradun,Uttarakhand,224,559,40.07155635062612,Very High
+Dwarka,Delhi,154,685,22.48175182481752,High
+Bareilly,Uttar Pradesh,161,10117,1.591380844123752,High
+Azamgarh,Uttar Pradesh,130,10117,1.2849658989819115,High
+Vizianagaram,Andhra Pradesh,122,2341,5.211448099102947,High
+Ghazipur,Uttar Pradesh,147,10117,1.4529999011564694,High
+Raipur,Chhattisgarh,103,439,23.462414578587698,High
+Rachakonda Commissionerate,Telangana,2192,15297,14.329607112505721,Very High
+Guntur,Andhra Pradesh,348,2341,14.86544211875267,Very High
+Haveri,Karnataka,118,12556,0.9397897419560369,High
+Jagityal,Telangana,156,15297,1.0198078054520494,High
+Guwahati City,Assam,373,1733,21.52336987882285,Very High
+Mau,Uttar Pradesh,124,10117,1.225659780567362,High
+Sonitpur,Assam,504,1733,29.082515868436236,Very High
+Gorakhpur,Uttar Pradesh,222,10117,2.1943263813383416,Very High
+Meerut,Uttar Pradesh,190,10117,1.8780270831274093,High
+Medak,Telangana,127,15297,0.8302281493103223,High
+Chennai,Tamil Nadu,271,2082,13.016330451488953,Very High
+Sangareddy,Telangana,286,15297,1.8696476433287572,Very High
+Bengaluru City,Karnataka,9940,12556,79.16533928002548,Very High
+Nagpur Commr.,Maharashtra,211,8249,2.55788580433992,Very High
+Bolangir,Odisha,107,1983,5.395864851235502,High
+Kushi Nagar,Uttar Pradesh,108,10117,1.0675101314618958,High
+Lucknow Commissionarate,Uttar Pradesh,1134,10117,11.208856380349905,Very High
+Agra,Uttar Pradesh,160,10117,1.5814964910546605,High
+South,Delhi,123,685,17.956204379562042,High
+Kamrup,Assam,110,1733,6.3473744950952105,High
+Udhamsingh Nagar,Uttarakhand,122,559,21.82468694096601,High
+Varanasi Commissionarate,Uttar Pradesh,323,10117,3.192646041316596,Very High
+Kanpur Commissionarate,Uttar Pradesh,541,10117,5.347435010378571,Very High
+Belagavi City,Karnataka,109,12556,0.8681108633322714,High
+Surat City,Gujarat,371,1417,26.182074805928018,Very High
+Bhopal Commissionarate,Madhya Pradesh,110,826,13.317191283292978,High
+Tumakuru,Karnataka,154,12556,1.226505256451099,High
+Ahmednagar,Maharashtra,100,8249,1.212268153715602,High
+Mayurbhanj,Odisha,102,1983,5.143721633888049,High
+Gurugram,Haryana,168,681,24.669603524229075,High
+Ramagundam Commissionerate,Telangana,119,15297,0.7779303131332942,High
+Pune Commr.,Maharashtra,357,8249,4.327797308764699,Very High
+Cyber Crime Cell,Madhya Pradesh,275,826,33.29297820823244,Very High
+Bengaluru District,Karnataka,239,12556,1.903472443453329,Very High
+Mira Bhayandar Vasai Virar Commr.,Maharashtra,217,8249,2.630621893562856,Very High
+Raibareilly,Uttar Pradesh,101,10117,0.9983196599782544,High
+Navi Mumbai,Maharashtra,198,8249,2.400290944356892,High
+Patna,Bihar,345,1621,21.283158544108574,Very High
+Baghpat,Uttar Pradesh,260,10117,2.569931797963823,Very High
+Fatehgarh,Uttar Pradesh,113,10117,1.1169318968073538,High
+Gautambudh Nagar,Uttar Pradesh,878,10117,8.678461994662449,Very High
+Mathura,Uttar Pradesh,166,10117,1.6408026094692103,High
+Sambalpur,Odisha,185,1983,9.329299041855773,High
+Tirupati,Andhra Pradesh,179,2341,7.64630499786416,High
+Thane Commr.,Maharashtra,389,8249,4.715723117953692,Very High

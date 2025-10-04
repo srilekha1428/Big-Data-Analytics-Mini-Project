@@ -1,0 +1,936 @@
+district,state,district_total,state_total,district_share_of_state_pct,crime_level
+Kishanganj,Bihar,18,1621,1.1104256631708822,Low
+Sheohar,Bihar,6,1621,0.3701418877236274,Low
+Pathanamthitta,Kerala,31,773,4.010349288486417,Low
+Khasi Hills West,Meghalaya,2,75,2.666666666666667,Low
+Khasi Hills Eastern West,Meghalaya,1,75,1.3333333333333335,Low
+Boudh,Odisha,10,1983,0.5042864346949066,Low
+Muzaffarnagar,Uttar Pradesh,73,10117,0.7215577740436889,Medium
+Saharanpur,Uttar Pradesh,79,10117,0.7808638924582386,Medium
+Kalahandi,Odisha,47,1983,2.3701462430660616,Low
+CP Amritsar,Punjab,79,697,11.33428981348637,Medium
+Shamli,Uttar Pradesh,56,10117,0.5535237718691312,Medium
+Dibang Valley,Arunachal Pradesh,0,14,0.0,Low
+RPO,Assam,0,1733,0.0,Low
+Bharuch,Gujarat,27,1417,1.9054340155257588,Low
+Guna,Madhya Pradesh,5,826,0.6053268765133172,Low
+Trichy City,Tamil Nadu,17,2082,0.8165225744476465,Low
+Buxar,Bihar,24,1621,1.4805675508945095,Low
+Shopian,Jammu and Kashmir,0,173,0.0,Low
+Ahmedabad City,Gujarat,261,1417,18.419195483415667,Very High
+Kangra,Himachal Pradesh,6,77,7.792207792207792,Low
+Ramanagara,Karnataka,239,12556,1.903472443453329,Very High
+Nasik Rural,Maharashtra,26,8249,0.3151897199660565,Low
+Imphal East,Manipur,0,18,0.0,Low
+Dhalai,Tripura,0,30,0.0,Low
+Indore Railway,Madhya Pradesh,2,826,0.24213075060532688,Low
+Pilibhit,Uttar Pradesh,93,10117,0.9192448354255214,Medium
+Udupi,Karnataka,54,12556,0.4300732717425932,Medium
+Viiayawada Railway,Andhra Pradesh,1,2341,0.042716787697565144,Low
+Karbi Anglong,Assam,5,1733,0.28851702250432776,Low
+Rajkot Rural,Gujarat,13,1417,0.9174311926605505,Low
+Kakching,Manipur,0,18,0.0,Low
+Diu,Dadra and Nagar Haveli and Daman and Diu,0,5,0.0,Low
+Ahmedabad Rural,Gujarat,20,1417,1.4114326040931546,Low
+Dharwad,Karnataka,12,12556,0.0955718381650207,Low
+Pune Rural,Maharashtra,58,8249,0.7031155291550492,Medium
+CP Jalandhar,Punjab,75,697,10.760401721664275,Medium
+Auraiya,Uttar Pradesh,71,10117,0.7017890679055055,Medium
+Poonch,Jammu and Kashmir,1,173,0.5780346820809248,Low
+Kargil,Ladakh,3,3,100.0,Low
+Kakinada,Andhra Pradesh,53,2341,2.2639897479709523,Medium
+Raigad,Maharashtra,51,8249,0.618256758394957,Medium
+Kiphire,Nagaland,0,4,0.0,Low
+Cyberabad Commissionerate,Telangana,5424,15297,35.4579329280251,Very High
+Annamayya,Andhra Pradesh,5,2341,0.21358393848782573,Low
+Kottayam,Kerala,24,773,3.1047865459249677,Low
+Jharsuguda,Odisha,24,1983,1.2102874432677762,Low
+Thiruvannamalai,Tamil Nadu,43,2082,2.065321805955812,Low
+Unnao,Uttar Pradesh,73,10117,0.7215577740436889,Medium
+Datia,Madhya Pradesh,11,826,1.331719128329298,Low
+Vikarabad,Telangana,41,15297,0.2680264104072694,Low
+Kanpur Dehat,Uttar Pradesh,61,10117,0.6029455372145892,Medium
+Birbhum,West Bengal,14,401,3.4912718204488775,Low
+Railways Kashmir,Jammu and Kashmir,0,173,0.0,Low
+Trichy,Tamil Nadu,33,2082,1.585014409221902,Low
+Unakoti,Tripura,4,30,13.333333333333334,Low
+Barabanki,Uttar Pradesh,97,10117,0.9587822477018879,Medium
+Rampur,Uttar Pradesh,41,10117,0.4052584758327567,Low
+Daman,Dadra and Nagar Haveli and Daman and Diu,1,5,20.0,Low
+Eluru,Andhra Pradesh,73,2341,3.1183255019222553,Medium
+Katihar,Bihar,10,1621,0.6169031462060457,Low
+Mysuru City,Karnataka,274,12556,2.1822236381013065,Very High
+Jalore,Rajasthan,11,1833,0.6001091107474086,Low
+Koderma,Jharkhand,26,967,2.688728024819028,Low
+GRP,Haryana,3,681,0.4405286343612335,Low
+Bhadrak,Odisha,60,1983,3.0257186081694405,Medium
+Vellore,Tamil Nadu,40,2082,1.921229586935639,Low
+Etawah,Uttar Pradesh,27,10117,0.26687753286547394,Low
+Samastipur,Bihar,81,1621,4.996915484268969,Medium
+Anuppur,Madhya Pradesh,8,826,0.9685230024213075,Low
+Puducherry,Puducherry,64,64,100.0,Medium
+Spl Narcotic,Mizoram,0,1,0.0,Low
+Keonjhar,Odisha,67,1983,3.3787191124558746,Medium
+Tamulpur,Assam,4,1733,0.2308136180034622,Low
+Nagpur Rural,Maharashtra,91,8249,1.1031640198811978,Medium
+Narcotic,Manipur,0,18,0.0,Low
+Suryapet,Telangana,119,15297,0.7779303131332942,High
+Chitradurga,Karnataka,50,12556,0.398215992354253,Medium
+Rewa,Madhya Pradesh,29,826,3.5108958837772395,Low
+Fatehgarh Sahib,Punjab,10,697,1.4347202295552368,Low
+Kanyakumari,Tamil Nadu,5,2082,0.24015369836695488,Low
+Sipahijala,Tripura,3,30,10.0,Low
+Ranchi,Jharkhand,177,967,18.304033092037226,High
+Singrauli,Madhya Pradesh,11,826,1.331719128329298,Low
+Kamjong,Manipur,0,18,0.0,Low
+Kangpokpi,Manipur,0,18,0.0,Low
+Bankura,West Bengal,3,401,0.7481296758104738,Low
+Kaimur (Bhabhua),Bihar,16,1621,0.987045033929673,Low
+Giridih,Jharkhand,57,967,5.894519131334023,Medium
+Belagavi District,Karnataka,30,12556,0.23892959541255177,Low
+Sikar,Rajasthan,79,1833,4.30987452264048,Medium
+Cyber Cell,Tamil Nadu,3,2082,0.1440922190201729,Low
+Hyderabad Commissionerate,Telangana,4436,15297,28.999150160162124,Very High
+Warangal Commissionerate,Telangana,631,15297,4.124991828463098,Very High
+Haridwar,Uttarakhand,34,559,6.082289803220036,Low
+Naugachia,Bihar,27,1621,1.6656384947563232,Low
+Sabarkantha,Gujarat,61,1417,4.304869442484121,Medium
+K.G.F.,Karnataka,55,12556,0.43803759158967825,Medium
+Seoni,Madhya Pradesh,5,826,0.6053268765133172,Low
+Satara,Maharashtra,37,8249,0.4485392168747727,Low
+Sangrur,Punjab,22,697,3.1563845050215207,Low
+Barrackpur PC,West Bengal,27,401,6.733167082294264,Low
+Jaipur South,Rajasthan,91,1833,4.964539007092199,Medium
+Kowai,Tripura,2,30,6.666666666666667,Low
+Chandoli,Uttar Pradesh,33,10117,0.32618365128002375,Low
+Muzaffarpur,Bihar,55,1621,3.3929673041332507,Medium
+Narayanpur,Chhattisgarh,3,439,0.683371298405467,Low
+Chhatarpur,Madhya Pradesh,2,826,0.24213075060532688,Low
+Ratnagiri,Maharashtra,62,8249,0.7516062553036731,Medium
+Garo Hills East,Meghalaya,10,75,13.333333333333334,Low
+SRP(Rourkela),Odisha,2,1983,0.10085728693898136,Low
+Mahoba,Uttar Pradesh,20,10117,0.19768706138183256,Low
+Crime Branch,Arunachal Pradesh,0,14,0.0,Low
+Gaurela-Pendra-Marwari,Chhattisgarh,8,439,1.8223234624145785,Low
+Saraikela,Jharkhand,17,967,1.7580144777662874,Low
+Bhind,Madhya Pradesh,13,826,1.573849878934625,Low
+DCP CTC,Odisha,90,1983,4.53857791225416,Medium
+Madurai City,Tamil Nadu,113,2082,5.427473583093179,High
+Namsai,Arunachal Pradesh,0,14,0.0,Low
+Sadia,Assam,6,1733,0.3462204270051933,Low
+Godda,Jharkhand,25,967,2.5853154084798344,Low
+Alwar,Rajasthan,137,1833,7.474086197490452,High
+South Andaman,Andaman and Nicobar Islands,25,28,89.28571428571429,Low
+Subansiri Lower,Arunachal Pradesh,0,14,0.0,Low
+Khagaria,Bihar,33,1621,2.0357803824799507,Low
+Cyber Surat Range,Gujarat,8,1417,0.5645730416372619,Low
+Jamshedpur Railway,Jharkhand,1,967,0.1034126163391934,Low
+K.Railways,Karnataka,0,12556,0.0,Low
+Gurdaspur,Punjab,21,697,3.012912482065997,Low
+Ajmer,Rajasthan,100,1833,5.455537370430987,High
+Ghaziabad,Uttar Pradesh,810,10117,8.006325985964219,Very High
+Shahdara,Delhi,45,685,6.569343065693431,Low
+Cyber Ahmedabad Range,Gujarat,35,1417,2.470007057163021,Low
+All Districts,Kerala,46,773,5.950840879689522,Low
+Narmadapuram,Madhya Pradesh,0,826,0.0,Low
+Malkangiri,Odisha,100,1983,5.0428643469490675,High
+Paschim Medinipur,West Bengal,3,401,0.7481296758104738,Low
+Siang Upper,Arunachal Pradesh,0,14,0.0,Low
+Mohla-Manpur-Ambagarh Chouki,Chhattisgarh,8,439,1.8223234624145785,Low
+Jamshedpur,Jharkhand,115,967,11.892450879007239,High
+Thiruvallur,Tamil Nadu,88,2082,4.226705091258405,Medium
+Sultanpur,Uttar Pradesh,97,10117,0.9587822477018879,Medium
+Kharagpur GRP,West Bengal,0,401,0.0,Low
+NTR,Andhra Pradesh,156,2341,6.663818880820162,High
+Ernakulam Commr.,Kerala,96,773,12.419146183699871,Medium
+Kendrapara,Odisha,63,1983,3.177004538577912,Medium
+Papum Pare Rural,Arunachal Pradesh,2,14,14.285714285714285,Low
+CID,Goa,51,90,56.666666666666664,Medium
+West,Delhi,144,685,21.021897810218977,High
+Changlang,Arunachal Pradesh,2,14,14.285714285714285,Low
+Subansiri Upper,Arunachal Pradesh,0,14,0.0,Low
+Sakti,Chhattisgarh,11,439,2.5056947608200453,Low
+CID,Himachal Pradesh,0,77,0.0,Low
+Khammam Commissionerate,Telangana,237,15297,1.5493233967444597,Very High
+Bahraich,Uttar Pradesh,79,10117,0.7808638924582386,Medium
+Bagalkot,Karnataka,21,12556,0.16725071678878625,Low
+Krishnagar,West Bengal,0,401,0.0,Low
+Pulwama,Jammu and Kashmir,0,173,0.0,Low
+Siang West,Arunachal Pradesh,2,14,14.285714285714285,Low
+Bizapur,Chhattisgarh,2,439,0.45558086560364464,Low
+Panchmahal,Gujarat,7,1417,0.4940014114326041,Low
+Rajgarh,Madhya Pradesh,2,826,0.24213075060532688,Low
+Mamit,Mizoram,0,1,0.0,Low
+Hapur,Uttar Pradesh,48,10117,0.47444894731639814,Low
+Jalaun,Uttar Pradesh,54,10117,0.5337550657309479,Medium
+Sant Kabirnagar,Uttar Pradesh,38,10117,0.37560541662548186,Low
+Udhampur,Jammu and Kashmir,5,173,2.8901734104046244,Low
+Cyber,Himachal Pradesh,7,77,9.090909090909092,Low
+Hazaribagh,Jharkhand,46,967,4.756980351602896,Low
+Hubballi Dharwad City,Karnataka,343,12556,2.7317617075501754,Very High
+Namchi (South),Sikkim,0,26,0.0,Low
+Kumaram Bheem Asifabad,Telangana,35,15297,0.22880303327449825,Low
+Aligarh,Uttar Pradesh,154,10117,1.5221903726401107,High
+Amethi,Uttar Pradesh,42,10117,0.4151428289018484,Low
+Hoshiarpur,Punjab,101,697,14.49067431850789,High
+Kapurthala,Punjab,16,697,2.295552367288379,Low
+Muzaffarpur Railway,Bihar,1,1621,0.061690314620604564,Low
+Morbi,Gujarat,13,1417,0.9174311926605505,Low
+Yadgiri,Karnataka,8,12556,0.06371455877668047,Low
+Shahdol,Madhya Pradesh,6,826,0.7263922518159807,Low
+Lunglei,Mizoram,0,1,0.0,Low
+Jaipur West,Rajasthan,59,1833,3.218767048554282,Medium
+South Salmara,Assam,4,1733,0.2308136180034622,Low
+Palwal,Haryana,59,681,8.663729809104257,Medium
+Tarn Taran,Punjab,9,697,1.291248206599713,Low
+Tenkasi,Tamil Nadu,57,2082,2.7377521613832854,Medium
+Devbhumi Dwarka,Gujarat,7,1417,0.4940014114326041,Low
+Mandsaur,Madhya Pradesh,14,826,1.694915254237288,Low
+Berhampur,Odisha,65,1983,3.2778618255168936,Medium
+Patiala,Punjab,10,697,1.4347202295552368,Low
+Special Crime Wing Kashmir,Jammu and Kashmir,1,173,0.5780346820809248,Low
+Cyber Crime Jammu,Jammu and Kashmir,60,173,34.68208092485549,Medium
+Hissar,Haryana,61,681,8.95741556534508,Medium
+Solapur Rural,Maharashtra,62,8249,0.7516062553036731,Medium
+Dholpur,Rajasthan,55,1833,3.000545553737043,Medium
+Tiruppattur,Tamil Nadu,25,2082,1.2007684918347743,Low
+Hamirpur,Uttar Pradesh,40,10117,0.3953741227636651,Low
+Jehanabad,Bihar,17,1621,1.0487353485502777,Low
+Jaipur East,Rajasthan,82,1833,4.4735406437534095,Medium
+Krishnagiri,Tamil Nadu,47,2082,2.2574447646493754,Low
+Dang,Gujarat,0,1417,0.0,Low
+Kozhikode Rural,Kerala,28,773,3.6222509702457955,Low
+Kolhapur,Maharashtra,55,8249,0.666747484543581,Medium
+Udalguri,Assam,9,1733,0.51933064050779,Low
+Khawzawl,Mizoram,0,1,0.0,Low
+Bulandshahar,Uttar Pradesh,312,10117,3.083918157556588,Very High
+Deoria,Uttar Pradesh,65,10117,0.6424829494909557,Medium
+Special Crime Wing Jammu,Jammu and Kashmir,0,173,0.0,Low
+Jaipur Metro,Rajasthan,0,1833,0.0,Low
+Siddipet Commissionerate,Telangana,246,15297,1.6081584624436165,Very High
+Maharajganj,Uttar Pradesh,52,10117,0.5139863595927646,Medium
+Cyber Cell,Uttarakhand,30,559,5.366726296958855,Low
+Chandannagar PC,West Bengal,8,401,1.99501246882793,Low
+Jangipur Police District,West Bengal,2,401,0.4987531172069825,Low
+Jamalpur Railway,Bihar,0,1621,0.0,Low
+Deoghar,Jharkhand,97,967,10.031023784901757,Medium
+Akola,Maharashtra,29,8249,0.3515577645775246,Low
+Ukhrul,Manipur,0,18,0.0,Low
+Prayagraj,Uttar Pradesh,891,10117,8.806958584560642,Very High
+Vasanasi Dehat,Uttar Pradesh,0,10117,0.0,Low
+Lakhisarai,Bihar,14,1621,0.863664404688464,Low
+Nawadah,Bihar,37,1621,2.282541640962369,Low
+Dhamtari,Chhattisgarh,15,439,3.416856492027335,Low
+Amravati Commr.,Maharashtra,65,8249,0.7879742999151413,Medium
+Pimpri Chinchwad City,Maharashtra,214,8249,2.594253848951388,Very High
+Gajapati,Odisha,32,1983,1.6137165910237017,Low
+Batala,Punjab,18,697,2.582496413199426,Low
+Chittorgarh,Rajasthan,7,1833,0.3818876159301691,Low
+Salem City,Tamil Nadu,64,2082,3.073967339097022,Medium
+Kollam Rural,Kerala,45,773,5.821474773609314,Low
+Indore Commissionarate,Madhya Pradesh,47,826,5.690072639225181,Low
+Nanded,Maharashtra,43,8249,0.5212753060977089,Low
+DCP BBSR,Odisha,95,1983,4.790721129601614,Medium
+SOG,Rajasthan,0,1833,0.0,Low
+Sirmaur,Himachal Pradesh,1,77,1.2987012987012987,Low
+Ramgarh,Jharkhand,25,967,2.5853154084798344,Low
+Palnadu,Andhra Pradesh,30,2341,1.2815036309269543,Low
+Botad,Gujarat,8,1417,0.5645730416372619,Low
+Barwani,Madhya Pradesh,0,826,0.0,Low
+Intelligence Wing,Punjab,0,697,0.0,Low
+SCRB,Rajasthan,16,1833,0.872885979268958,Low
+Narayanpet,Telangana,49,15297,0.32032424658429753,Low
+Total Districts,Total Districts,65893,65893,100.0,Very High
+Garhwa,Jharkhand,18,967,1.861427094105481,Low
+Peren,Nagaland,0,4,0.0,Low
+Churu,Rajasthan,14,1833,0.7637752318603382,Low
+Shrawasti,Uttar Pradesh,17,10117,0.16803400217455766,Low
+Sundarban Police,West Bengal,11,401,2.7431421446384037,Low
+Kameng East,Arunachal Pradesh,1,14,7.142857142857142,Low
+Bettiah,Bihar,56,1621,3.454657618753856,Medium
+Balod,Chhattisgarh,14,439,3.189066059225513,Low
+Kondagaon,Chhattisgarh,13,439,2.9612756264236904,Low
+Hamirpur,Himachal Pradesh,3,77,3.896103896103896,Low
+Beed,Maharashtra,114,8249,1.381985695235786,High
+Kandhamal,Odisha,18,1983,0.9077155824508321,Low
+Bharatpur,Rajasthan,72,1833,3.927986906710311,Medium
+Nalanda,Bihar,89,1621,5.490438001233806,Medium
+Rohtak,Haryana,28,681,4.1116005873715125,Low
+Raichur,Karnataka,25,12556,0.1991079961771265,Low
+Uttara Kannada,Karnataka,48,12556,0.3822873526600828,Low
+Nizamabad Commissionerate,Telangana,134,15297,0.875988755965222,High
+Outer,Delhi,26,685,3.795620437956204,Low
+Dhubri,Assam,25,1733,1.4425851125216387,Low
+Jorhat,Assam,43,1733,2.4812463935372184,Low
+Madhubani,Bihar,17,1621,1.0487353485502777,Low
+W.Rly Vadodara,Gujarat,2,1417,0.14114326040931546,Low
+Amravati Rural,Maharashtra,82,8249,0.9940598860467935,Medium
+Coimbatore,Tamil Nadu,51,2082,2.4495677233429394,Medium
+Sri Potti Sriramulu Nellore,Andhra Pradesh,10,2341,0.42716787697565145,Low
+Visakhapatnam,Andhra Pradesh,621,2341,26.527125160187953,Very High
+Lohit,Arunachal Pradesh,0,14,0.0,Low
+Gopalganj,Bihar,6,1621,0.3701418877236274,Low
+Ratlam,Madhya Pradesh,20,826,2.4213075060532687,Low
+Jodhpur Rural,Rajasthan,10,1833,0.5455537370430987,Low
+Amreli,Gujarat,16,1417,1.1291460832745237,Low
+Gondia,Maharashtra,6,8249,0.07273608922293612,Low
+Spl Cell,Delhi,16,685,2.335766423357664,Low
+Gariyaband,Chhattisgarh,11,439,2.5056947608200453,Low
+GRP Raipur,Chhattisgarh,0,439,0.0,Low
+Alapuzha,Kerala,41,773,5.304010349288486,Low
+Lakshadweep,Lakshadweep,1,1,100.0,Low
+Karimganj,Assam,22,1733,1.269474899019042,Low
+Jaunpur,Uttar Pradesh,94,10117,0.929129188494613,Medium
+Darrang,Assam,36,1733,2.07732256203116,Low
+Durg,Chhattisgarh,31,439,7.061503416856492,Low
+Una,Himachal Pradesh,2,77,2.5974025974025974,Low
+Pathankot,Punjab,23,697,3.2998565279770444,Low
+Sarangarh-Bilaigarh,Chhattisgarh,0,439,0.0,Low
+Arvalli,Gujarat,8,1417,0.5645730416372619,Low
+Bhopal Railway,Madhya Pradesh,0,826,0.0,Low
+Bhandara,Maharashtra,32,8249,0.3879258091889926,Low
+Kamareddy,Telangana,295,15297,1.928482709027914,Very High
+Guntakal Railway,Andhra Pradesh,0,2341,0.0,Low
+Cyber Gandhinagar Range,Gujarat,12,1417,0.8468595624558928,Low
+Muktsar,Punjab,12,697,1.721664275466284,Low
+Railway Police Secunderabad,Telangana,0,15297,0.0,Low
+Ayodhya,Uttar Pradesh,77,10117,0.7610951863200554,Medium
+Tirap,Arunachal Pradesh,0,14,0.0,Low
+Jabalpur Railway,Madhya Pradesh,0,826,0.0,Low
+Metro,Delhi,0,685,0.0,Low
+Karnal,Haryana,25,681,3.671071953010279,Low
+Gonda,Uttar Pradesh,85,10117,0.8401700108727884,Medium
+Bhavnagar,Gujarat,22,1417,1.55257586450247,Low
+Jalna,Maharashtra,121,8249,1.4668444659958784,High
+GRP,Punjab,1,697,0.1434720229555237,Low
+Kishtwar,Jammu and Kashmir,0,173,0.0,Low
+Parvathipuram Manyam,Andhra Pradesh,16,2341,0.6834686031610423,Low
+Kameng West,Arunachal Pradesh,0,14,0.0,Low
+Anand,Gujarat,29,1417,2.046577275935074,Low
+Tikamgarh,Madhya Pradesh,8,826,0.9685230024213075,Low
+Gaya,Bihar,88,1621,5.428747686613201,Medium
+Narmada,Gujarat,5,1417,0.35285815102328866,Low
+Surat Rural,Gujarat,18,1417,1.2702893436838392,Low
+Dhanbad,Jharkhand,47,967,4.860392967942089,Low
+Gumla,Jharkhand,17,967,1.7580144777662874,Low
+Mumbai Commr.,Maharashtra,4724,8249,57.26754758152504,Very High
+Senapati,Manipur,0,18,0.0,Low
+Bhadradri Kothagudem,Telangana,117,15297,0.764855854089037,High
+Jashpur,Chhattisgarh,6,439,1.366742596810934,Low
+Jhabua,Madhya Pradesh,0,826,0.0,Low
+Shivpuri,Madhya Pradesh,11,826,1.331719128329298,Low
+Solapur Commr.,Maharashtra,30,8249,0.3636804461146806,Low
+Mahabubnagar,Telangana,87,15297,0.5687389684251815,Medium
+Chitrakoot,Uttar Pradesh,25,10117,0.2471088267272907,Low
+Valsad,Gujarat,14,1417,0.9880028228652082,Low
+Betul,Madhya Pradesh,2,826,0.24213075060532688,Low
+Palghar,Maharashtra,23,8249,0.2788216753545884,Low
+Balasore,Odisha,41,1983,2.0675743822491177,Low
+Firozabad,Uttar Pradesh,95,10117,0.9390135415637046,Medium
+Dehradun,Uttarakhand,224,559,40.07155635062612,Very High
+Khandwa,Madhya Pradesh,0,826,0.0,Low
+Dhule,Maharashtra,14,8249,0.16971754152018428,Low
+Chandel,Manipur,0,18,0.0,Low
+Imphal West,Manipur,3,18,16.666666666666664,Low
+Kolkata,West Bengal,75,401,18.703241895261847,Medium
+Purab Medinipur,West Bengal,34,401,8.478802992518704,Low
+Dwarka,Delhi,154,685,22.48175182481752,High
+Srikakulam,Andhra Pradesh,99,2341,4.22896198205895,Medium
+Faridabad,Haryana,47,681,6.901615271659324,Low
+Panchkula,Haryana,17,681,2.4963289280469896,Low
+Chamarajnagar,Karnataka,20,12556,0.15928639694170119,Low
+Gomati,Tripura,1,30,3.3333333333333335,Low
+Ambedkar Nagar,Uttar Pradesh,54,10117,0.5337550657309479,Medium
+Bareilly,Uttar Pradesh,161,10117,1.591380844123752,High
+Bageshwar,Uttarakhand,3,559,0.5366726296958855,Low
+Siang East,Arunachal Pradesh,0,14,0.0,Low
+Deogarh,Odisha,9,1983,0.45385779122541603,Low
+Dhenkanal,Odisha,48,1983,2.4205748865355523,Low
+Bundi,Rajasthan,2,1833,0.10911074740861974,Low
+Kota Rural,Rajasthan,20,1833,1.0911074740861975,Low
+Theni,Tamil Nadu,68,2082,3.266090297790586,Medium
+Azamgarh,Uttar Pradesh,130,10117,1.2849658989819115,High
+Kurnool,Andhra Pradesh,18,2341,0.7689021785561726,Low
+Murshidabad Police District,West Bengal,4,401,0.997506234413965,Low
+Anakapalli,Andhra Pradesh,55,2341,2.349423323366083,Medium
+Vizianagaram,Andhra Pradesh,122,2341,5.211448099102947,High
+Anjaw,Arunachal Pradesh,0,14,0.0,Low
+Morigaon,Assam,6,1733,0.3462204270051933,Low
+Bidar,Karnataka,19,12556,0.15132207709461612,Low
+Ropar,Punjab,0,697,0.0,Low
+Ramnathapuram,Tamil Nadu,74,2082,3.554274735830932,Medium
+Balrampur,Uttar Pradesh,25,10117,0.2471088267272907,Low
+Hooghly Rural Police,West Bengal,7,401,1.7456359102244388,Low
+Anantapuramu,Andhra Pradesh,38,2341,1.6232379325074753,Low
+Dhemaji,Assam,3,1733,0.17311021350259664,Low
+Baddi,Himachal Pradesh,3,77,3.896103896103896,Low
+Adilabad,Telangana,37,15297,0.24187749231875533,Low
+Bandipora,Jammu and Kashmir,2,173,1.1560693641618496,Low
+Saiha,Mizoram,0,1,0.0,Low
+Rajsamand,Rajasthan,16,1833,0.872885979268958,Low
+Perambalur,Tamil Nadu,10,2082,0.48030739673390976,Low
+SPUWAC,Delhi,0,685,0.0,Low
+Supaul,Bihar,8,1621,0.4935225169648365,Low
+Ballari,Karnataka,44,12556,0.3504300732717426,Low
+Jodhpur East,Rajasthan,61,1833,3.3278777959629027,Medium
+Ramban,Jammu and Kashmir,3,173,1.7341040462427744,Low
+Siang,Arunachal Pradesh,0,14,0.0,Low
+Tamenglong,Manipur,0,18,0.0,Low
+Jagatsinghpur,Odisha,56,1983,2.8240040342914776,Medium
+Karauli,Rajasthan,53,1833,2.8914348063284234,Medium
+GRP,Uttar Pradesh,1,10117,0.009884353069091627,Low
+Bhadohi,Uttar Pradesh,21,10117,0.2075714144509242,Low
+Dantewara,Chhattisgarh,18,439,4.100227790432802,Low
+Sindhudurg,Maharashtra,37,8249,0.4485392168747727,Low
+North Goa,Goa,11,90,12.222222222222221,Low
+Bikaner,Rajasthan,32,1833,1.745771958537916,Low
+Avadi,Tamil Nadu,38,2082,1.8251681075888568,Low
+Basirhat,West Bengal,15,401,3.7406483790523692,Low
+Bagaha,Bihar,16,1621,0.987045033929673,Low
+Rohtas,Bihar,14,1621,0.863664404688464,Low
+Cyber Bhavnagar Range,Gujarat,13,1417,0.9174311926605505,Low
+Ballia,Uttar Pradesh,71,10117,0.7017890679055055,Medium
+Ghazipur,Uttar Pradesh,147,10117,1.4529999011564694,High
+Raiganj,West Bengal,10,401,2.493765586034913,Low
+North & Middle Andaman,Andaman and Nicobar Islands,2,28,7.142857142857142,Low
+Raipur,Chhattisgarh,103,439,23.462414578587698,High
+Rachakonda Commissionerate,Telangana,2192,15297,14.329607112505721,Very High
+Chandigarh,Chandigarh,27,27,100.0,Low
+Leh,Ladakh,0,3,0.0,Low
+Dhar,Madhya Pradesh,8,826,0.9685230024213075,Low
+Khasi Hills East,Meghalaya,17,75,22.666666666666664,Low
+Cuttack,Odisha,33,1983,1.6641452344931922,Low
+Doda,Jammu and Kashmir,0,173,0.0,Low
+Bongaigaon,Assam,41,1733,2.3658395845354874,Low
+Mandya,Karnataka,56,12556,0.4460019114367633,Medium
+Balaghat,Madhya Pradesh,4,826,0.48426150121065376,Low
+Aizawl,Mizoram,0,1,0.0,Low
+Cyber,Mizoram,0,1,0.0,Low
+Pauri Garhwal,Uttarakhand,12,559,2.146690518783542,Low
+Rajouri,Jammu and Kashmir,4,173,2.312138728323699,Low
+Guntur,Andhra Pradesh,348,2341,14.86544211875267,Very High
+Hamren,Assam,8,1733,0.4616272360069244,Low
+South Goa,Goa,28,90,31.11111111111111,Low
+Kannur Rural,Kerala,1,773,0.129366106080207,Low
+Indore Rural,Madhya Pradesh,5,826,0.6053268765133172,Low
+Bangaon,West Bengal,16,401,3.99002493765586,Low
+Kurung Kumey,Arunachal Pradesh,0,14,0.0,Low
+Sheikhpura,Bihar,5,1621,0.30845157310302285,Low
+Nayagarh,Odisha,11,1983,0.5547150781643975,Low
+Ariyalur,Tamil Nadu,11,2082,0.5283381364073007,Low
+Thoothukudi,Tamil Nadu,14,2082,0.6724303554274735,Low
+North,Tripura,0,30,0.0,Low
+Bidhannagar PC,West Bengal,5,401,1.2468827930174564,Low
+Rewari,Haryana,18,681,2.643171806167401,Low
+Sonipat,Haryana,19,681,2.7900146842878124,Low
+Lawngtlai,Mizoram,1,1,100.0,Low
+SAS Nagar,Punjab,22,697,3.1563845050215207,Low
+Hanumangarh,Rajasthan,38,1833,2.073104200763775,Low
+SOU,Assam,0,1733,0.0,Low
+Economic Offences Unit,Bihar,17,1621,1.0487353485502777,Low
+GRP,Himachal Pradesh,0,77,0.0,Low
+Neemuch,Madhya Pradesh,14,826,1.694915254237288,Low
+Panna,Madhya Pradesh,8,826,0.9685230024213075,Low
+Moga,Punjab,30,697,4.304160688665711,Low
+Munger,Bihar,14,1621,0.863664404688464,Low
+Vijayanagara,Karnataka,5,12556,0.039821599235425297,Low
+Tuensang,Nagaland,0,4,0.0,Low
+Nabarangpur,Odisha,42,1983,2.118003025718608,Low
+Rourkela,Odisha,93,1983,4.689863842662632,Medium
+Udaipur,Rajasthan,21,1833,1.1456628477905073,Low
+Thirunelveli,Tamil Nadu,51,2082,2.4495677233429394,Medium
+Purulia,West Bengal,0,401,0.0,Low
+Dima Hasao,Assam,6,1733,0.3462204270051933,Low
+Sirsa,Haryana,2,681,0.2936857562408223,Low
+Haveri,Karnataka,118,12556,0.9397897419560369,High
+Kanpur Outer,Uttar Pradesh,0,10117,0.0,Low
+Pithoragarh,Uttarakhand,46,559,8.228980322003578,Low
+Tawang,Arunachal Pradesh,0,14,0.0,Low
+Sibsagar,Assam,12,1733,0.6924408540103866,Low
+Kanker,Chhattisgarh,6,439,1.366742596810934,Low
+Bilaspur,Himachal Pradesh,2,77,2.5974025974025974,Low
+Kinnaur,Himachal Pradesh,2,77,2.5974025974025974,Low
+Kaushambi,Uttar Pradesh,55,10117,0.5436394188000395,Medium
+Almora,Uttarakhand,12,559,2.146690518783542,Low
+West Godavari,Andhra Pradesh,26,2341,1.1106364801366937,Low
+Kabirdham,Chhattisgarh,4,439,0.9111617312072893,Low
+Rajnandgaon,Chhattisgarh,5,439,1.1389521640091116,Low
+Ambala,Haryana,28,681,4.1116005873715125,Low
+Khiri,Uttar Pradesh,71,10117,0.7017890679055055,Medium
+Gir Somnath,Gujarat,3,1417,0.2117148906139732,Low
+Junagadh,Gujarat,4,1417,0.2822865208186309,Low
+Surendranagar,Gujarat,10,1417,0.7057163020465773,Low
+Chikkaballapura,Karnataka,96,12556,0.7645747053201656,Medium
+Vidisha,Madhya Pradesh,0,826,0.0,Low
+Jagityal,Telangana,156,15297,1.0198078054520494,High
+Alirajpur,Madhya Pradesh,0,826,0.0,Low
+Katni,Madhya Pradesh,3,826,0.36319612590799033,Low
+Special Task Force,Punjab,0,697,0.0,Low
+Madhepura,Bihar,14,1621,0.863664404688464,Low
+Nagapattinam,Tamil Nadu,17,2082,0.8165225744476465,Low
+CICE Kashmir,Jammu and Kashmir,6,173,3.4682080924855487,Low
+Guwahati City,Assam,373,1733,21.52336987882285,Very High
+Jamui,Bihar,55,1621,3.3929673041332507,Medium
+Kasargod,Kerala,17,773,2.1992238033635187,Low
+Lower Siang,Arunachal Pradesh,0,14,0.0,Low
+Barpeta,Assam,39,1733,2.2504327755337563,Low
+Anti Terrorist Squad,Bihar,0,1621,0.0,Low
+Pakur,Jharkhand,14,967,1.4477766287487073,Low
+Dindigul,Tamil Nadu,68,2082,3.266090297790586,Medium
+Mandi,Himachal Pradesh,7,77,9.090909090909092,Low
+Kalaburgi,Karnataka,20,12556,0.15928639694170119,Low
+Nandurbar,Maharashtra,21,8249,0.2545763122802764,Low
+Chengalpattu,Tamil Nadu,36,2082,1.729106628242075,Low
+Mau,Uttar Pradesh,124,10117,1.225659780567362,High
+Awantipora,Jammu and Kashmir,0,173,0.0,Low
+Sonitpur,Assam,504,1733,29.082515868436236,Very High
+Gorakhpur,Uttar Pradesh,222,10117,2.1943263813383416,Very High
+Baruipur Police,West Bengal,3,401,0.7481296758104738,Low
+EOW Jammu,Jammu and Kashmir,7,173,4.046242774566474,Low
+Motihari,Bihar,47,1621,2.8994447871684144,Low
+Mon,Nagaland,2,4,50.0,Low
+Rajanna Siricilla,Telangana,63,15297,0.4118454598940969,Medium
+Hojai,Assam,62,1733,3.577611079053664,Medium
+Amritsar Rural,Punjab,7,697,1.0043041606886656,Low
+Kalimpong,West Bengal,1,401,0.24937655860349126,Low
+Rohini,Delhi,27,685,3.9416058394160585,Low
+Leparada,Arunachal Pradesh,1,14,7.142857142857142,Low
+Banka,Bihar,17,1621,1.0487353485502777,Low
+Mysuru District,Karnataka,54,12556,0.4300732717425932,Medium
+Sidhi,Madhya Pradesh,19,826,2.3002421307506054,Low
+Niwari,Madhya Pradesh,1,826,0.12106537530266344,Low
+Garo Hills South,Meghalaya,7,75,9.333333333333334,Low
+Railway Trichy,Tamil Nadu,0,2082,0.0,Low
+Purnea,Bihar,14,1621,0.863664404688464,Low
+Vadodara Rural,Gujarat,15,1417,1.058574453069866,Low
+Jamtara,Jharkhand,84,967,8.686659772492245,Medium
+Mulug,Telangana,26,15297,0.16996796757534155,Low
+Porbandar,Gujarat,8,1417,0.5645730416372619,Low
+Hansi,Haryana,10,681,1.4684287812041115,Low
+Wayanadu,Kerala,40,773,5.17464424320828,Low
+Jhunjhunu,Rajasthan,24,1833,1.309328968903437,Low
+Pratapgarh,Rajasthan,24,1833,1.309328968903437,Low
+Tonk,Rajasthan,16,1833,0.872885979268958,Low
+Banda,Uttar Pradesh,71,10117,0.7017890679055055,Medium
+Jammu,Jammu and Kashmir,9,173,5.202312138728324,Low
+Khunti,Jharkhand,10,967,1.0341261633919339,Low
+Meerut,Uttar Pradesh,190,10117,1.8780270831274093,High
+Yamunanagar,Haryana,26,681,3.81791483113069,Low
+Sehore,Madhya Pradesh,1,826,0.12106537530266344,Low
+Gadchiroli,Maharashtra,13,8249,0.15759485998302825,Low
+Jajpur,Odisha,79,1983,3.983862834089763,Medium
+Bureau of Investigation,Punjab,40,697,5.738880918220947,Low
+Medak,Telangana,127,15297,0.8302281493103223,High
+Howrah GRP,West Bengal,0,401,0.0,Low
+Baramulla,Jammu and Kashmir,1,173,0.5780346820809248,Low
+CID,Assam,4,1733,0.2308136180034622,Low
+Balodbazar,Chhattisgarh,12,439,2.733485193621868,Low
+Kaithal,Haryana,16,681,2.3494860499265786,Low
+Mahendergarh,Haryana,16,681,2.3494860499265786,Low
+Mandla,Madhya Pradesh,1,826,0.12106537530266344,Low
+Dausa,Rajasthan,51,1833,2.7823240589198037,Medium
+Siliguri PC,West Bengal,23,401,5.7356608478802995,Low
+Kheda,Gujarat,38,1417,2.681721947776994,Low
+Kupwara,Jammu and Kashmir,0,173,0.0,Low
+Surajpur,Chhattisgarh,23,439,5.239179954441914,Low
+Charkhi Dadri,Haryana,3,681,0.4405286343612335,Low
+Kota City,Rajasthan,30,1833,1.6366612111292964,Low
+Palakkad,Kerala,78,773,10.090556274256144,Medium
+Agar,Madhya Pradesh,0,826,0.0,Low
+Gwalior,Madhya Pradesh,94,826,11.380145278450362,Medium
+Bhopal Rural,Madhya Pradesh,2,826,0.24213075060532688,Low
+Rayagada,Odisha,47,1983,2.3701462430660616,Low
+Barasat,West Bengal,13,401,3.2418952618453867,Low
+Vigilance,Delhi,0,685,0.0,Low
+Nandyal,Andhra Pradesh,43,2341,1.8368218709953013,Low
+Chennai,Tamil Nadu,271,2082,13.016330451488953,Very High
+Virudhunagar,Tamil Nadu,39,2082,1.8731988472622478,Low
+GRP,Tripura,0,30,0.0,Low
+South,Tripura,2,30,6.666666666666667,Low
+Mainpuri,Uttar Pradesh,26,10117,0.2569931797963823,Low
+Budgam,Jammu and Kashmir,0,173,0.0,Low
+Arwal,Bihar,36,1621,2.2208513263417644,Low
+Serchhip,Mizoram,0,1,0.0,Low
+Pali,Rajasthan,7,1833,0.3818876159301691,Low
+Dakshina Kannada,Karnataka,29,12556,0.2309652755654667,Low
+Harda,Madhya Pradesh,14,826,1.694915254237288,Low
+Karur,Tamil Nadu,13,2082,0.6243996157540825,Low
+Sangareddy,Telangana,286,15297,1.8696476433287572,Very High
+Diamond Harbour Police,West Bengal,10,401,2.493765586034913,Low
+Nilgiris,Tamil Nadu,31,2082,1.48895292987512,Low
+Villupuram,Tamil Nadu,80,2082,3.842459173871278,Medium
+Malda,West Bengal,14,401,3.4912718204488775,Low
+North-East,Delhi,6,685,0.8759124087591241,Low
+Sawai Madhopur,Rajasthan,49,1833,2.673213311511184,Low
+Alipurduar,West Bengal,5,401,1.2468827930174564,Low
+Outer North,Delhi,9,685,1.313868613138686,Low
+Shiyomi,Arunachal Pradesh,0,14,0.0,Low
+Charaideo,Assam,9,1733,0.51933064050779,Low
+Tapi,Gujarat,1,1417,0.07057163020465773,Low
+Cyber Vadodara Range,Gujarat,8,1417,0.5645730416372619,Low
+Sirohi,Rajasthan,38,1833,2.073104200763775,Low
+Namakkal,Tamil Nadu,34,2082,1.633045148895293,Low
+North,Delhi,0,685,0.0,Low
+Dindori,Madhya Pradesh,3,826,0.36319612590799033,Low
+Jalgaon,Maharashtra,98,8249,1.18802279064129,Medium
+Garo Hills South West,Meghalaya,3,75,4.0,Low
+Karimnagar Commissionerate,Telangana,86,15297,0.5622017389030529,Medium
+North-West,Delhi,14,685,2.0437956204379564,Low
+Samba,Jammu and Kashmir,1,173,0.5780346820809248,Low
+Jalandhar Rural,Punjab,32,697,4.591104734576758,Low
+Ganganagar,Rajasthan,30,1833,1.6366612111292964,Low
+Bengaluru City,Karnataka,9940,12556,79.16533928002548,Very High
+Nagpur Commr.,Maharashtra,211,8249,2.55788580433992,Very High
+CID,Manipur,15,18,83.33333333333334,Low
+Wokha,Nagaland,0,4,0.0,Low
+Baran,Rajasthan,12,1833,0.6546644844517185,Low
+Salem,Tamil Nadu,44,2082,2.1133525456292026,Low
+Chaibasa,Jharkhand,16,967,1.6546018614270943,Low
+Chikkamagaluru,Karnataka,69,12556,0.5495380694488691,Medium
+Malappuram,Kerala,53,773,6.85640362225097,Medium
+Aurangabad Rural,Maharashtra,57,8249,0.690992847617893,Medium
+Tengnoupal,Manipur,0,18,0.0,Low
+Bolangir,Odisha,107,1983,5.395864851235502,High
+Kushi Nagar,Uttar Pradesh,108,10117,1.0675101314618958,High
+Sealdah GRP,West Bengal,0,401,0.0,Low
+Sopore,Jammu and Kashmir,0,173,0.0,Low
+Karaikal,Puducherry,0,64,0.0,Low
+CID Crime,Gujarat,7,1417,0.4940014114326041,Low
+Jhalawar,Rajasthan,31,1833,1.691216584833606,Low
+Lucknow Commissionarate,Uttar Pradesh,1134,10117,11.208856380349905,Very High
+Siliguri GRP,West Bengal,0,401,0.0,Low
+Kachchh East(G),Gujarat,19,1417,1.340860973888497,Low
+Tiruppur,Tamil Nadu,33,2082,1.585014409221902,Low
+Fazilka,Punjab,15,697,2.1520803443328553,Low
+Agra,Uttar Pradesh,160,10117,1.5814964910546605,High
+Sitapur,Uttar Pradesh,58,10117,0.5732924780073144,Medium
+IGI Airport,Delhi,1,685,0.145985401459854,Low
+South,Delhi,123,685,17.956204379562042,High
+Kra Dadi,Arunachal Pradesh,0,14,0.0,Low
+Chirang,Assam,0,1733,0.0,Low
+Majuli,Assam,8,1733,0.4616272360069244,Low
+Ferozepur,Punjab,8,697,1.1477761836441895,Low
+Champawat,Uttarakhand,15,559,2.6833631484794274,Low
+Shahjahanpur,Uttar Pradesh,68,10117,0.6721360086982306,Medium
+Sitamarhi,Bihar,44,1621,2.7143738433066007,Low
+Trivandrum Commr.,Kerala,93,773,12.03104786545925,Medium
+Kohima,Nagaland,0,4,0.0,Low
+Nalbari,Assam,8,1733,0.4616272360069244,Low
+Patna Railway,Bihar,0,1621,0.0,Low
+Puri,Odisha,71,1983,3.580433686333838,Medium
+Asansol-Durgapur PC,West Bengal,25,401,6.234413965087282,Low
+Islampur,West Bengal,2,401,0.4987531172069825,Low
+EOW,Delhi,1,685,0.145985401459854,Low
+Kamrup,Assam,110,1733,6.3473744950952105,High
+Lahaul & Spiti,Himachal Pradesh,0,77,0.0,Low
+South-East,Delhi,53,685,7.737226277372263,Medium
+Sri Sathya Sai,Andhra Pradesh,67,2341,2.8620247757368644,Medium
+Korba,Chhattisgarh,11,439,2.5056947608200453,Low
+Khargone,Madhya Pradesh,2,826,0.24213075060532688,Low
+Longding,Arunachal Pradesh,0,14,0.0,Low
+Begusarai,Bihar,31,1621,1.9123997532387416,Low
+Irrigation & Power,Haryana,0,681,0.0,Low
+Shimla,Himachal Pradesh,17,77,22.07792207792208,Low
+Crime Branch,Kerala,0,773,0.0,Low
+Chhindwara,Madhya Pradesh,0,826,0.0,Low
+Ludhiana Rural,Punjab,14,697,2.008608321377331,Low
+GRP Jodhpur,Rajasthan,0,1833,0.0,Low
+Dewas,Madhya Pradesh,0,826,0.0,Low
+CID CB,Odisha,12,1983,0.6051437216338881,Low
+Jamnagar,Gujarat,19,1417,1.340860973888497,Low
+Churachandpur,Manipur,0,18,0.0,Low
+Erode,Tamil Nadu,29,2082,1.392891450528338,Low
+Pudukottai,Tamil Nadu,16,2082,0.7684918347742555,Low
+Ashok Nagar,Madhya Pradesh,0,826,0.0,Low
+Handwara,Jammu and Kashmir,0,173,0.0,Low
+Satna,Madhya Pradesh,3,826,0.36319612590799033,Low
+Garo Hills North,Meghalaya,4,75,5.333333333333334,Low
+Khanna,Punjab,3,697,0.430416068866571,Low
+Nagaur,Rajasthan,76,1833,4.14620840152755,Medium
+Udhamsingh Nagar,Uttarakhand,122,559,21.82468694096601,High
+BIEO,Assam,0,1733,0.0,Low
+Baksa,Assam,21,1733,1.2117714945181766,Low
+Raigarh,Chhattisgarh,2,439,0.45558086560364464,Low
+Sarguja,Chhattisgarh,17,439,3.8724373576309796,Low
+Mehsana,Gujarat,17,1417,1.1997177134791814,Low
+Thoubal,Manipur,0,18,0.0,Low
+SSB,Rajasthan,0,1833,0.0,Low
+Prakasam,Andhra Pradesh,90,2341,3.8445108927808627,Medium
+Tinsukia,Assam,85,1733,4.904789382573572,Medium
+Fatehabad,Haryana,10,681,1.4684287812041115,Low
+Sundargarh,Odisha,49,1983,2.4710035300050426,Low
+Uttarkashi,Uttarakhand,6,559,1.073345259391771,Low
+Dibrugarh,Assam,47,1733,2.7120600115406805,Low
+Simdega,Jharkhand,16,967,1.6546018614270943,Low
+Mokokchung,Nagaland,0,4,0.0,Low
+Varanasi Commissionarate,Uttar Pradesh,323,10117,3.192646041316596,Very High
+Nagaon,Assam,17,1733,0.9809578765147143,Low
+Cyber Border Range,Gujarat,0,1417,0.0,Low
+Bathinda,Punjab,10,697,1.4347202295552368,Low
+Kanpur Commissionarate,Uttar Pradesh,541,10117,5.347435010378571,Very High
+Barmer,Rajasthan,95,1833,5.182760501909438,Medium
+East,Delhi,21,685,3.065693430656934,Low
+STF,Assam,0,1733,0.0,Low
+Bhojpur,Bihar,27,1621,1.6656384947563232,Low
+Shimoga,Karnataka,25,12556,0.1991079961771265,Low
+Gangtok (East),Sikkim,26,26,100.0,Low
+Kasganj,Uttar Pradesh,51,10117,0.504102006523673,Medium
+Kulgam,Jammu and Kashmir,0,173,0.0,Low
+Alluri Sitharama Raju,Andhra Pradesh,1,2341,0.042716787697565144,Low
+Mungali,Chhattisgarh,7,439,1.5945330296127564,Low
+Hassan,Karnataka,43,12556,0.3424657534246575,Low
+Ri-Bhoi,Meghalaya,8,75,10.666666666666668,Low
+Hnahthial,Mizoram,0,1,0.0,Low
+Gyalshing (West),Sikkim,0,26,0.0,Low
+Railway Chennai,Tamil Nadu,0,2082,0.0,Low
+Sambhal,Uttar Pradesh,46,10117,0.45468024117821493,Low
+New Delhi,Delhi,11,685,1.6058394160583942,Low
+RAILWAY,Delhi,0,685,0.0,Low
+Gadag,Karnataka,16,12556,0.12742911755336095,Low
+Belagavi City,Karnataka,109,12556,0.8681108633322714,High
+Thane Rural,Maharashtra,13,8249,0.15759485998302825,Low
+Sukma,Chhattisgarh,2,439,0.45558086560364464,Low
+Cyber Panchmahal Range,Gujarat,4,1417,0.2822865208186309,Low
+Ernakulam Rural,Kerala,24,773,3.1047865459249677,Low
+Mumbai Railway,Maharashtra,28,8249,0.33943508304036857,Low
+Srinagar,Jammu and Kashmir,1,173,0.5780346820809248,Low
+Pakkessang,Arunachal Pradesh,0,14,0.0,Low
+Davanagere,Karnataka,91,12556,0.7247531060847403,Medium
+Parbhani,Maharashtra,32,8249,0.3879258091889926,Low
+Dimapur,Nagaland,2,4,50.0,Low
+Tehri Garhwal,Uttarakhand,8,559,1.4311270125223614,Low
+Reasi,Jammu and Kashmir,1,173,0.5780346820809248,Low
+Hailakandi,Assam,15,1733,0.8655510675129832,Low
+Surat City,Gujarat,371,1417,26.182074805928018,Very High
+Shajapur,Madhya Pradesh,3,826,0.36319612590799033,Low
+Khasi Hills South West,Meghalaya,5,75,6.666666666666667,Low
+Darjeeling,West Bengal,0,401,0.0,Low
+Balrampur,Chhattisgarh,0,439,0.0,Low
+Cyber Junagadh Range,Gujarat,54,1417,3.8108680310515175,Medium
+South-West,Delhi,16,685,2.335766423357664,Low
+Kachchh West(B),Gujarat,38,1417,2.681721947776994,Low
+Jhajjar,Haryana,26,681,3.81791483113069,Low
+Bokaro,Jharkhand,20,967,2.0682523267838677,Low
+Ujjain,Madhya Pradesh,15,826,1.8159806295399514,Low
+Nasik Commr.,Maharashtra,55,8249,0.666747484543581,Medium
+Lucknow Grameen,Uttar Pradesh,0,10117,0.0,Low
+Saran,Bihar,37,1621,2.282541640962369,Low
+Chatra,Jharkhand,15,967,1.5511892450879008,Low
+Lakhimpur,Assam,18,1733,1.03866128101558,Low
+Pakyong (East),Sikkim,0,26,0.0,Low
+Sivagangai,Tamil Nadu,40,2082,1.921229586935639,Low
+Thrissur Rural,Kerala,28,773,3.6222509702457955,Low
+Ganjam,Odisha,56,1983,2.8240040342914776,Medium
+Aurangabad,Bihar,49,1621,3.0228254164096238,Low
+Latur,Maharashtra,47,8249,0.5697660322463329,Low
+Garo Hills West,Meghalaya,7,75,9.333333333333334,Low
+Phek,Nagaland,0,4,0.0,Low
+Jaintia Hills East,Meghalaya,0,75,0.0,Low
+Dungarpur,Rajasthan,1,1833,0.05455537370430987,Low
+Tiruppur City,Tamil Nadu,36,2082,1.729106628242075,Low
+Jayashankar Bhupalpalli,Telangana,16,15297,0.10459567235405634,Low
+Nainital,Uttarakhand,38,559,6.797853309481217,Low
+Solan,Himachal Pradesh,3,77,3.896103896103896,Low
+Pherzawl,Manipur,0,18,0.0,Low
+Cuddalore,Tamil Nadu,53,2082,2.5456292026897214,Medium
+Thirunelveli City,Tamil Nadu,23,2082,1.1047070124879923,Low
+Jhansi,Uttar Pradesh,92,10117,0.9093604823564299,Medium
+Kannauj,Uttar Pradesh,37,10117,0.3657210635563902,Low
+Goalpara,Assam,39,1733,2.2504327755337563,Low
+Dhanbad Railway,Jharkhand,0,967,0.0,Low
+Sheopur,Madhya Pradesh,5,826,0.6053268765133172,Low
+Kolasib,Mizoram,0,1,0.0,Low
+Malerkotla,Punjab,3,697,0.430416068866571,Low
+Cyber Crime Kashmir,Jammu and Kashmir,56,173,32.369942196531795,Medium
+Janjgir,Chhattisgarh,17,439,3.8724373576309796,Low
+Khairagarh - Chhuikhadan-Gandai,Chhattisgarh,6,439,1.366742596810934,Low
+YSR,Andhra Pradesh,32,2341,1.3669372063220846,Low
+Bishnupur,Manipur,0,18,0.0,Low
+Railways Jammu,Jammu and Kashmir,0,173,0.0,Low
+EOW Kashmir,Jammu and Kashmir,5,173,2.8901734104046244,Low
+Kurukshetra,Haryana,35,681,5.139500734214391,Low
+Zunheboto,Nagaland,0,4,0.0,Low
+Jogulamba Gadwal,Telangana,33,15297,0.21572857423024122,Low
+Nagpur Railway,Maharashtra,0,8249,0.0,Low
+GRP Ajmer,Rajasthan,2,1833,0.10911074740861974,Low
+Jaipur Rural,Rajasthan,69,1833,3.764320785597381,Medium
+Mirzapur,Uttar Pradesh,62,10117,0.612829890283681,Medium
+Bhopal Commissionarate,Madhya Pradesh,110,826,13.317191283292978,High
+Morena,Madhya Pradesh,0,826,0.0,Low
+Khurda,Odisha,16,1983,0.8068582955118508,Low
+Other Units,Tamil Nadu,5,2082,0.24015369836695488,Low
+Sidharthnagar,Uttar Pradesh,76,10117,0.7512108332509637,Medium
+Navsari,Gujarat,15,1417,1.058574453069866,Low
+Latehar,Jharkhand,32,967,3.3092037228541886,Low
+Thiruvarur,Tamil Nadu,19,2082,0.9125840537944284,Low
+Nagarkurnool,Telangana,76,15297,0.4968294436817676,Medium
+Sonbhadra,Uttar Pradesh,60,10117,0.5930611841454977,Medium
+Kathua,Jammu and Kashmir,1,173,0.5780346820809248,Low
+Krishna,Andhra Pradesh,77,2341,3.289192652712516,Medium
+Patan,Gujarat,19,1417,1.340860973888497,Low
+Lohardagga,Jharkhand,10,967,1.0341261633919339,Low
+SBS Nagar,Punjab,13,697,1.8651362984218076,Low
+Kallakurichi,Tamil Nadu,9,2082,0.43227665706051877,Low
+Anantnag,Jammu and Kashmir,3,173,1.7341040462427744,Low
+Bajali,Assam,15,1733,0.8655510675129832,Low
+Osmanabad,Maharashtra,39,8249,0.47278457994908474,Low
+Saitual,Mizoram,0,1,0.0,Low
+Golaghat,Assam,16,1733,0.9232544720138488,Low
+Baragarh,Odisha,71,1983,3.580433686333838,Medium
+Pratapgarh,Uttar Pradesh,82,10117,0.8105169516655134,Medium
+Lower Dibang Valley,Arunachal Pradesh,0,14,0.0,Low
+Bhagalpur,Bihar,47,1621,2.8994447871684144,Low
+Saharsa,Bihar,24,1621,1.4805675508945095,Low
+Siwan,Bihar,16,1621,0.987045033929673,Low
+Noney,Manipur,0,18,0.0,Low
+NRI Wing,Punjab,0,697,0.0,Low
+Jaisalmer,Rajasthan,16,1833,0.872885979268958,Low
+Kanchipuram,Tamil Nadu,20,2082,0.9606147934678195,Low
+Koriya,Chhattisgarh,2,439,0.45558086560364464,Low
+Cyber Rajkot Range,Gujarat,3,1417,0.2117148906139732,Low
+Tumakuru,Karnataka,154,12556,1.226505256451099,High
+Barnala,Punjab,14,697,2.008608321377331,Low
+Wanaparthy,Telangana,38,15297,0.2484147218408838,Low
+Jind,Haryana,8,681,1.1747430249632893,Low
+Angul,Odisha,89,1983,4.48814926878467,Medium
+Nirmal,Telangana,37,15297,0.24187749231875533,Low
+Basti,Uttar Pradesh,81,10117,0.8006325985964218,Medium
+Moradabad,Uttar Pradesh,53,10117,0.5238707126618563,Medium
+Soreng (West),Sikkim,0,26,0.0,Low
+Dharmapuri,Tamil Nadu,44,2082,2.1133525456292026,Low
+Bijnor,Uttar Pradesh,79,10117,0.7808638924582386,Medium
+Railways Katra,Jammu and Kashmir,0,173,0.0,Low
+GRP,Assam,0,1733,0.0,Low
+Bhiwani,Haryana,11,681,1.6152716593245229,Low
+Kozhikode Commr.,Kerala,45,773,5.821474773609314,Low
+Ahmednagar,Maharashtra,100,8249,1.212268153715602,High
+Pune Railway,Maharashtra,0,8249,0.0,Low
+Mayurbhanj,Odisha,102,1983,5.143721633888049,High
+SRP(Cuttack),Odisha,1,1983,0.05042864346949068,Low
+Nalgonda,Telangana,95,15297,0.6210368046022096,Medium
+Lalitpur,Uttar Pradesh,36,10117,0.3558367104872986,Low
+Dakshin Dinajpur,West Bengal,9,401,2.2443890274314215,Low
+Cachar,Assam,87,1733,5.0201961915753035,Medium
+Rajkot City,Gujarat,38,1417,2.681721947776994,Low
+Railways,Kerala,1,773,0.129366106080207,Low
+Buldhana,Maharashtra,77,8249,0.9334464783610134,Medium
+Anti Narcotic Task Force Kashmir,Jammu and Kashmir,0,173,0.0,Low
+Biswanath,Assam,6,1733,0.3462204270051933,Low
+Jagdalpur,Chhattisgarh,38,439,8.656036446469248,Low
+Burhanpur,Madhya Pradesh,9,826,1.0895883777239708,Low
+Chandrapur,Maharashtra,78,8249,0.9455691598981695,Medium
+Thanjavur,Tamil Nadu,58,2082,2.785782901056676,Medium
+Jalpaiguri,West Bengal,11,401,2.7431421446384037,Low
+Dumka,Jharkhand,24,967,2.481902792140641,Low
+Kannur City,Kerala,14,773,1.8111254851228977,Low
+Kollam Commr.,Kerala,12,773,1.5523932729624839,Low
+Faridkot,Punjab,7,697,1.0043041606886656,Low
+Kokrajhar,Assam,20,1733,1.154068090017311,Low
+Mahasamund,Chhattisgarh,2,439,0.45558086560364464,Low
+Kullu,Himachal Pradesh,23,77,29.87012987012987,Low
+Palamu,Jharkhand,38,967,3.9296794208893484,Low
+Banaskantha,Gujarat,29,1417,2.046577275935074,Low
+Gurugram,Haryana,168,681,24.669603524229075,High
+Ramagundam Commissionerate,Telangana,119,15297,0.7779303131332942,High
+West,Tripura,18,30,60.0,Low
+Kodagu,Karnataka,28,12556,0.22300095571838166,Low
+Pune Commr.,Maharashtra,357,8249,4.327797308764699,Very High
+Jaintia Hills West,Meghalaya,4,75,5.333333333333334,Low
+Coochbehar,West Bengal,8,401,1.99501246882793,Low
+CICE Jammu,Jammu and Kashmir,6,173,3.4682080924855487,Low
+Idukki,Kerala,27,773,3.4928848641655885,Low
+Nuapada,Odisha,18,1983,0.9077155824508321,Low
+Sonepur,Odisha,12,1983,0.6051437216338881,Low
+Hathras,Uttar Pradesh,44,10117,0.4349115350400316,Low
+Central,Delhi,6,685,0.8759124087591241,Low
+Katihar Railway,Bihar,2,1621,0.12338062924120913,Low
+Jabalpur,Madhya Pradesh,8,826,0.9685230024213075,Low
+Cyber Crime Cell,Madhya Pradesh,275,826,33.29297820823244,Very High
+Manendragarh-Chirmiri-Bharatpur,Chhattisgarh,7,439,1.5945330296127564,Low
+Dahod,Gujarat,8,1417,0.5645730416372619,Low
+W.Rly Ahmedabad,Gujarat,1,1417,0.07057163020465773,Low
+Badaun,Uttar Pradesh,61,10117,0.6029455372145892,Medium
+Howrah PC,West Bengal,14,401,3.4912718204488775,Low
+Kamle,Arunachal Pradesh,0,14,0.0,Low
+Bemetra,Chhattisgarh,12,439,2.733485193621868,Low
+Bengaluru District,Karnataka,239,12556,1.903472443453329,Very High
+Koppal,Karnataka,22,12556,0.1752150366358713,Low
+Coimbatore City,Tamil Nadu,68,2082,3.266090297790586,Medium
+Howrah Rural,West Bengal,4,401,0.997506234413965,Low
+Darbhanga,Bihar,51,1621,3.146206045650833,Medium
+Mahisagar,Gujarat,3,1417,0.2117148906139732,Low
+Panipat,Haryana,22,681,3.2305433186490458,Low
+Narsinghpur,Madhya Pradesh,10,826,1.2106537530266344,Low
+Mansa,Punjab,2,697,0.2869440459110474,Low
+Jaipur Crime,Rajasthan,36,1833,1.9639934533551555,Low
+Ganderbal,Jammu and Kashmir,0,173,0.0,Low
+Araria,Bihar,30,1621,1.850709438618137,Low
+Chamba,Himachal Pradesh,1,77,1.2987012987012987,Low
+Mira Bhayandar Vasai Virar Commr.,Maharashtra,217,8249,2.630621893562856,Very High
+Longleng,Nagaland,0,4,0.0,Low
+CP Ludhiana,Punjab,80,697,11.477761836441895,Medium
+Raibareilly,Uttar Pradesh,101,10117,0.9983196599782544,High
+Champhai,Mizoram,0,1,0.0,Low
+Rudra Prayag,Uttarakhand,3,559,0.5366726296958855,Low
+Dr BR Ambedkar Konaseema,Andhra Pradesh,29,2341,1.2387868432293891,Low
+Aurangabad Commr.,Maharashtra,96,8249,1.1637774275669779,Medium
+Hingoli,Maharashtra,7,8249,0.08485877076009214,Low
+Washim,Maharashtra,14,8249,0.16971754152018428,Low
+Cyber Cell,Meghalaya,7,75,9.333333333333334,Low
+Chamoli,Uttarakhand,6,559,1.073345259391771,Low
+East Godavari,Andhra Pradesh,78,2341,3.331909440410081,Medium
+Navi Mumbai,Maharashtra,198,8249,2.400290944356892,High
+Patna,Bihar,345,1621,21.283158544108574,Very High
+Umaria,Madhya Pradesh,0,826,0.0,Low
+Ranipet,Tamil Nadu,46,2082,2.2094140249759846,Low
+Baghpat,Uttar Pradesh,260,10117,2.569931797963823,Very High
+Anti Narcotic Task Force Jammu,Jammu and Kashmir,0,173,0.0,Low
+Vadodara City,Gujarat,55,1417,3.8814396612561755,Medium
+Bhilwara,Rajasthan,91,1833,4.964539007092199,Medium
+Mangaluru City,Karnataka,68,12556,0.541573749601784,Medium
+Trivandrum Rural,Kerala,29,773,3.751617076326003,Low
+Koraput,Odisha,62,1983,3.1265758951084215,Medium
+Jhargram,West Bengal,6,401,1.4962593516209477,Low
+Purba Bardhaman,West Bengal,19,401,4.738154613466334,Low
+Banswara,Rajasthan,14,1833,0.7637752318603382,Low
+Etah,Uttar Pradesh,56,10117,0.5535237718691312,Medium
+Crime Branch,Delhi,12,685,1.7518248175182483,Low
+Yavatmal,Maharashtra,31,8249,0.37580312765183654,Low
+Jiribam,Manipur,0,18,0.0,Low
+Fatehgarh,Uttar Pradesh,113,10117,1.1169318968073538,High
+Chhotaudepur,Gujarat,5,1417,0.35285815102328866,Low
+Sangli,Maharashtra,41,8249,0.49702994302339676,Low
+Jodhpur West,Rajasthan,66,1833,3.600654664484452,Medium
+Gautambudh Nagar,Uttar Pradesh,878,10117,8.678461994662449,Very High
+Mangan (North),Sikkim,0,26,0.0,Low
+Hardoi,Uttar Pradesh,52,10117,0.5139863595927646,Medium
+Kolar,Karnataka,55,12556,0.43803759158967825,Medium
+Mahabubabad,Telangana,59,15297,0.38569654180558277,Medium
+Papum Pare City,Arunachal Pradesh,6,14,42.857142857142854,Low
+Gandhinagar,Gujarat,26,1417,1.834862385321101,Low
+Nuh,Haryana,23,681,3.3773861967694567,Low
+Vijayapura,Karnataka,59,12556,0.46989487097801846,Medium
+Bhiwadi,Rajasthan,37,1833,2.0185488270594654,Low
+Tambaram,Tamil Nadu,16,2082,0.7684918347742555,Low
+Mathura,Uttar Pradesh,166,10117,1.6408026094692103,High
+Kalaburgi City,Karnataka,18,12556,0.14335775724753105,Low
+Damoh,Madhya Pradesh,2,826,0.24213075060532688,Low
+Sambalpur,Odisha,185,1983,9.329299041855773,High
+Tirupati,Andhra Pradesh,179,2341,7.64630499786416,High
+Vaishali,Bihar,66,1621,4.0715607649599015,Medium
+Thane Commr.,Maharashtra,389,8249,4.715723117953692,Very High
+Fatehpur,Uttar Pradesh,71,10117,0.7017890679055055,Medium
+Ranaghat,West Bengal,0,401,0.0,Low
+Dadra and Nagar Haveli,Dadra and Nagar Haveli and Daman and Diu,4,5,80.0,Low
+Bapatla,Andhra Pradesh,17,2341,0.7261853908586074,Low
+Bilaspur,Chhattisgarh,23,439,5.239179954441914,Low
+Aurangabad Railway,Maharashtra,0,8249,0.0,Low
+Jaipur North,Rajasthan,42,1833,2.2913256955810146,Low
+Chittoor,Andhra Pradesh,57,2341,2.4348568987612134,Medium
+Sahebganj,Jharkhand,20,967,2.0682523267838677,Low
+Raisen,Madhya Pradesh,0,826,0.0,Low
+Sagar,Madhya Pradesh,11,826,1.331719128329298,Low
+Wardha,Maharashtra,54,8249,0.654624803006425,Medium
+Madurai,Tamil Nadu,82,2082,3.9385206532180597,Medium
+GRP,Uttarakhand,0,559,0.0,Low
+Nicobar,Andaman and Nicobar Islands,1,28,3.571428571428571,Low

@@ -1,0 +1,936 @@
+district,state,cluster
+Kishanganj,Bihar,0
+Sheohar,Bihar,0
+Pathanamthitta,Kerala,0
+Khasi Hills West,Meghalaya,0
+Khasi Hills Eastern West,Meghalaya,0
+Boudh,Odisha,0
+Muzaffarnagar,Uttar Pradesh,0
+Saharanpur,Uttar Pradesh,0
+Kalahandi,Odisha,0
+CP Amritsar,Punjab,0
+Shamli,Uttar Pradesh,0
+Dibang Valley,Arunachal Pradesh,0
+RPO,Assam,0
+Bharuch,Gujarat,0
+Guna,Madhya Pradesh,0
+Trichy City,Tamil Nadu,0
+Buxar,Bihar,0
+Shopian,Jammu and Kashmir,0
+Ahmedabad City,Gujarat,0
+Kangra,Himachal Pradesh,0
+Ramanagara,Karnataka,0
+Nasik Rural,Maharashtra,0
+Imphal East,Manipur,0
+Dhalai,Tripura,0
+Indore Railway,Madhya Pradesh,0
+Pilibhit,Uttar Pradesh,0
+Udupi,Karnataka,0
+Viiayawada Railway,Andhra Pradesh,0
+Karbi Anglong,Assam,0
+Rajkot Rural,Gujarat,0
+Kakching,Manipur,0
+Diu,Dadra and Nagar Haveli and Daman and Diu,0
+Ahmedabad Rural,Gujarat,0
+Dharwad,Karnataka,0
+Pune Rural,Maharashtra,0
+CP Jalandhar,Punjab,0
+Auraiya,Uttar Pradesh,0
+Poonch,Jammu and Kashmir,0
+Kargil,Ladakh,0
+Kakinada,Andhra Pradesh,0
+Raigad,Maharashtra,0
+Kiphire,Nagaland,0
+Cyberabad Commissionerate,Telangana,0
+Annamayya,Andhra Pradesh,0
+Kottayam,Kerala,0
+Jharsuguda,Odisha,0
+Thiruvannamalai,Tamil Nadu,0
+Unnao,Uttar Pradesh,0
+Datia,Madhya Pradesh,0
+Vikarabad,Telangana,0
+Kanpur Dehat,Uttar Pradesh,0
+Birbhum,West Bengal,0
+Railways Kashmir,Jammu and Kashmir,0
+Trichy,Tamil Nadu,0
+Unakoti,Tripura,0
+Barabanki,Uttar Pradesh,0
+Rampur,Uttar Pradesh,0
+Daman,Dadra and Nagar Haveli and Daman and Diu,0
+Eluru,Andhra Pradesh,0
+Katihar,Bihar,0
+Mysuru City,Karnataka,0
+Jalore,Rajasthan,0
+Koderma,Jharkhand,0
+GRP,Haryana,0
+Bhadrak,Odisha,0
+Vellore,Tamil Nadu,0
+Etawah,Uttar Pradesh,0
+Samastipur,Bihar,0
+Anuppur,Madhya Pradesh,0
+Puducherry,Puducherry,0
+Spl Narcotic,Mizoram,0
+Keonjhar,Odisha,0
+Tamulpur,Assam,0
+Nagpur Rural,Maharashtra,0
+Narcotic,Manipur,0
+Suryapet,Telangana,0
+Chitradurga,Karnataka,0
+Rewa,Madhya Pradesh,0
+Fatehgarh Sahib,Punjab,0
+Kanyakumari,Tamil Nadu,0
+Sipahijala,Tripura,0
+Ranchi,Jharkhand,0
+Singrauli,Madhya Pradesh,0
+Kamjong,Manipur,0
+Kangpokpi,Manipur,0
+Bankura,West Bengal,0
+Kaimur (Bhabhua),Bihar,0
+Giridih,Jharkhand,0
+Belagavi District,Karnataka,0
+Sikar,Rajasthan,0
+Cyber Cell,Tamil Nadu,0
+Hyderabad Commissionerate,Telangana,0
+Warangal Commissionerate,Telangana,0
+Haridwar,Uttarakhand,0
+Naugachia,Bihar,0
+Sabarkantha,Gujarat,0
+K.G.F.,Karnataka,0
+Seoni,Madhya Pradesh,0
+Satara,Maharashtra,0
+Sangrur,Punjab,0
+Barrackpur PC,West Bengal,0
+Jaipur South,Rajasthan,0
+Kowai,Tripura,0
+Chandoli,Uttar Pradesh,0
+Muzaffarpur,Bihar,0
+Narayanpur,Chhattisgarh,0
+Chhatarpur,Madhya Pradesh,0
+Ratnagiri,Maharashtra,0
+Garo Hills East,Meghalaya,0
+SRP(Rourkela),Odisha,0
+Mahoba,Uttar Pradesh,0
+Crime Branch,Arunachal Pradesh,0
+Gaurela-Pendra-Marwari,Chhattisgarh,0
+Saraikela,Jharkhand,0
+Bhind,Madhya Pradesh,0
+DCP CTC,Odisha,0
+Madurai City,Tamil Nadu,0
+Namsai,Arunachal Pradesh,0
+Sadia,Assam,0
+Godda,Jharkhand,0
+Alwar,Rajasthan,0
+South Andaman,Andaman and Nicobar Islands,0
+Subansiri Lower,Arunachal Pradesh,0
+Khagaria,Bihar,0
+Cyber Surat Range,Gujarat,0
+Jamshedpur Railway,Jharkhand,0
+K.Railways,Karnataka,0
+Gurdaspur,Punjab,0
+Ajmer,Rajasthan,0
+Ghaziabad,Uttar Pradesh,0
+Shahdara,Delhi,0
+Cyber Ahmedabad Range,Gujarat,0
+All Districts,Kerala,0
+Narmadapuram,Madhya Pradesh,0
+Malkangiri,Odisha,0
+Paschim Medinipur,West Bengal,0
+Siang Upper,Arunachal Pradesh,0
+Mohla-Manpur-Ambagarh Chouki,Chhattisgarh,0
+Jamshedpur,Jharkhand,0
+Thiruvallur,Tamil Nadu,0
+Sultanpur,Uttar Pradesh,0
+Kharagpur GRP,West Bengal,0
+NTR,Andhra Pradesh,0
+Ernakulam Commr.,Kerala,0
+Kendrapara,Odisha,0
+Papum Pare Rural,Arunachal Pradesh,0
+CID,Goa,0
+West,Delhi,0
+Changlang,Arunachal Pradesh,0
+Subansiri Upper,Arunachal Pradesh,0
+Sakti,Chhattisgarh,0
+CID,Himachal Pradesh,0
+Khammam Commissionerate,Telangana,0
+Bahraich,Uttar Pradesh,0
+Bagalkot,Karnataka,0
+Krishnagar,West Bengal,0
+Pulwama,Jammu and Kashmir,0
+Siang West,Arunachal Pradesh,0
+Bizapur,Chhattisgarh,0
+Panchmahal,Gujarat,0
+Rajgarh,Madhya Pradesh,0
+Mamit,Mizoram,0
+Hapur,Uttar Pradesh,0
+Jalaun,Uttar Pradesh,0
+Sant Kabirnagar,Uttar Pradesh,0
+Udhampur,Jammu and Kashmir,0
+Cyber,Himachal Pradesh,0
+Hazaribagh,Jharkhand,0
+Hubballi Dharwad City,Karnataka,0
+Namchi (South),Sikkim,0
+Kumaram Bheem Asifabad,Telangana,0
+Aligarh,Uttar Pradesh,0
+Amethi,Uttar Pradesh,0
+Hoshiarpur,Punjab,0
+Kapurthala,Punjab,0
+Muzaffarpur Railway,Bihar,0
+Morbi,Gujarat,0
+Yadgiri,Karnataka,0
+Shahdol,Madhya Pradesh,0
+Lunglei,Mizoram,0
+Jaipur West,Rajasthan,0
+South Salmara,Assam,0
+Palwal,Haryana,0
+Tarn Taran,Punjab,0
+Tenkasi,Tamil Nadu,0
+Devbhumi Dwarka,Gujarat,0
+Mandsaur,Madhya Pradesh,0
+Berhampur,Odisha,0
+Patiala,Punjab,0
+Special Crime Wing Kashmir,Jammu and Kashmir,0
+Cyber Crime Jammu,Jammu and Kashmir,0
+Hissar,Haryana,0
+Solapur Rural,Maharashtra,0
+Dholpur,Rajasthan,0
+Tiruppattur,Tamil Nadu,0
+Hamirpur,Uttar Pradesh,0
+Jehanabad,Bihar,0
+Jaipur East,Rajasthan,0
+Krishnagiri,Tamil Nadu,0
+Dang,Gujarat,0
+Kozhikode Rural,Kerala,0
+Kolhapur,Maharashtra,0
+Udalguri,Assam,0
+Khawzawl,Mizoram,0
+Bulandshahar,Uttar Pradesh,0
+Deoria,Uttar Pradesh,0
+Special Crime Wing Jammu,Jammu and Kashmir,0
+Jaipur Metro,Rajasthan,0
+Siddipet Commissionerate,Telangana,0
+Maharajganj,Uttar Pradesh,0
+Cyber Cell,Uttarakhand,0
+Chandannagar PC,West Bengal,0
+Jangipur Police District,West Bengal,0
+Jamalpur Railway,Bihar,0
+Deoghar,Jharkhand,0
+Akola,Maharashtra,0
+Ukhrul,Manipur,0
+Prayagraj,Uttar Pradesh,0
+Vasanasi Dehat,Uttar Pradesh,0
+Lakhisarai,Bihar,0
+Nawadah,Bihar,0
+Dhamtari,Chhattisgarh,0
+Amravati Commr.,Maharashtra,0
+Pimpri Chinchwad City,Maharashtra,0
+Gajapati,Odisha,0
+Batala,Punjab,0
+Chittorgarh,Rajasthan,0
+Salem City,Tamil Nadu,0
+Kollam Rural,Kerala,0
+Indore Commissionarate,Madhya Pradesh,0
+Nanded,Maharashtra,0
+DCP BBSR,Odisha,0
+SOG,Rajasthan,0
+Sirmaur,Himachal Pradesh,0
+Ramgarh,Jharkhand,0
+Palnadu,Andhra Pradesh,0
+Botad,Gujarat,0
+Barwani,Madhya Pradesh,0
+Intelligence Wing,Punjab,0
+SCRB,Rajasthan,0
+Narayanpet,Telangana,0
+Total Districts,Total Districts,1
+Garhwa,Jharkhand,0
+Peren,Nagaland,0
+Churu,Rajasthan,0
+Shrawasti,Uttar Pradesh,0
+Sundarban Police,West Bengal,0
+Kameng East,Arunachal Pradesh,0
+Bettiah,Bihar,0
+Balod,Chhattisgarh,0
+Kondagaon,Chhattisgarh,0
+Hamirpur,Himachal Pradesh,0
+Beed,Maharashtra,0
+Kandhamal,Odisha,0
+Bharatpur,Rajasthan,0
+Nalanda,Bihar,0
+Rohtak,Haryana,0
+Raichur,Karnataka,0
+Uttara Kannada,Karnataka,0
+Nizamabad Commissionerate,Telangana,0
+Outer,Delhi,0
+Dhubri,Assam,0
+Jorhat,Assam,0
+Madhubani,Bihar,0
+W.Rly Vadodara,Gujarat,0
+Amravati Rural,Maharashtra,0
+Coimbatore,Tamil Nadu,0
+Sri Potti Sriramulu Nellore,Andhra Pradesh,0
+Visakhapatnam,Andhra Pradesh,0
+Lohit,Arunachal Pradesh,0
+Gopalganj,Bihar,0
+Ratlam,Madhya Pradesh,0
+Jodhpur Rural,Rajasthan,0
+Amreli,Gujarat,0
+Gondia,Maharashtra,0
+Spl Cell,Delhi,0
+Gariyaband,Chhattisgarh,0
+GRP Raipur,Chhattisgarh,0
+Alapuzha,Kerala,0
+Lakshadweep,Lakshadweep,0
+Karimganj,Assam,0
+Jaunpur,Uttar Pradesh,0
+Darrang,Assam,0
+Durg,Chhattisgarh,0
+Una,Himachal Pradesh,0
+Pathankot,Punjab,0
+Sarangarh-Bilaigarh,Chhattisgarh,0
+Arvalli,Gujarat,0
+Bhopal Railway,Madhya Pradesh,0
+Bhandara,Maharashtra,0
+Kamareddy,Telangana,0
+Guntakal Railway,Andhra Pradesh,0
+Cyber Gandhinagar Range,Gujarat,0
+Muktsar,Punjab,0
+Railway Police Secunderabad,Telangana,0
+Ayodhya,Uttar Pradesh,0
+Tirap,Arunachal Pradesh,0
+Jabalpur Railway,Madhya Pradesh,0
+Metro,Delhi,0
+Karnal,Haryana,0
+Gonda,Uttar Pradesh,0
+Bhavnagar,Gujarat,0
+Jalna,Maharashtra,0
+GRP,Punjab,0
+Kishtwar,Jammu and Kashmir,0
+Parvathipuram Manyam,Andhra Pradesh,0
+Kameng West,Arunachal Pradesh,0
+Anand,Gujarat,0
+Tikamgarh,Madhya Pradesh,0
+Gaya,Bihar,0
+Narmada,Gujarat,0
+Surat Rural,Gujarat,0
+Dhanbad,Jharkhand,0
+Gumla,Jharkhand,0
+Mumbai Commr.,Maharashtra,0
+Senapati,Manipur,0
+Bhadradri Kothagudem,Telangana,0
+Jashpur,Chhattisgarh,0
+Jhabua,Madhya Pradesh,0
+Shivpuri,Madhya Pradesh,0
+Solapur Commr.,Maharashtra,0
+Mahabubnagar,Telangana,0
+Chitrakoot,Uttar Pradesh,0
+Valsad,Gujarat,0
+Betul,Madhya Pradesh,0
+Palghar,Maharashtra,0
+Balasore,Odisha,0
+Firozabad,Uttar Pradesh,0
+Dehradun,Uttarakhand,0
+Khandwa,Madhya Pradesh,0
+Dhule,Maharashtra,0
+Chandel,Manipur,0
+Imphal West,Manipur,0
+Kolkata,West Bengal,0
+Purab Medinipur,West Bengal,0
+Dwarka,Delhi,0
+Srikakulam,Andhra Pradesh,0
+Faridabad,Haryana,0
+Panchkula,Haryana,0
+Chamarajnagar,Karnataka,0
+Gomati,Tripura,0
+Ambedkar Nagar,Uttar Pradesh,0
+Bareilly,Uttar Pradesh,0
+Bageshwar,Uttarakhand,0
+Siang East,Arunachal Pradesh,0
+Deogarh,Odisha,0
+Dhenkanal,Odisha,0
+Bundi,Rajasthan,0
+Kota Rural,Rajasthan,0
+Theni,Tamil Nadu,0
+Azamgarh,Uttar Pradesh,0
+Kurnool,Andhra Pradesh,0
+Murshidabad Police District,West Bengal,0
+Anakapalli,Andhra Pradesh,0
+Vizianagaram,Andhra Pradesh,0
+Anjaw,Arunachal Pradesh,0
+Morigaon,Assam,0
+Bidar,Karnataka,0
+Ropar,Punjab,0
+Ramnathapuram,Tamil Nadu,0
+Balrampur,Uttar Pradesh,0
+Hooghly Rural Police,West Bengal,0
+Anantapuramu,Andhra Pradesh,0
+Dhemaji,Assam,0
+Baddi,Himachal Pradesh,0
+Adilabad,Telangana,0
+Bandipora,Jammu and Kashmir,0
+Saiha,Mizoram,0
+Rajsamand,Rajasthan,0
+Perambalur,Tamil Nadu,0
+SPUWAC,Delhi,0
+Supaul,Bihar,0
+Ballari,Karnataka,0
+Jodhpur East,Rajasthan,0
+Ramban,Jammu and Kashmir,0
+Siang,Arunachal Pradesh,0
+Tamenglong,Manipur,0
+Jagatsinghpur,Odisha,0
+Karauli,Rajasthan,0
+GRP,Uttar Pradesh,0
+Bhadohi,Uttar Pradesh,0
+Dantewara,Chhattisgarh,0
+Sindhudurg,Maharashtra,0
+North Goa,Goa,0
+Bikaner,Rajasthan,0
+Avadi,Tamil Nadu,0
+Basirhat,West Bengal,0
+Bagaha,Bihar,0
+Rohtas,Bihar,0
+Cyber Bhavnagar Range,Gujarat,0
+Ballia,Uttar Pradesh,0
+Ghazipur,Uttar Pradesh,0
+Raiganj,West Bengal,0
+North & Middle Andaman,Andaman and Nicobar Islands,0
+Raipur,Chhattisgarh,0
+Rachakonda Commissionerate,Telangana,0
+Chandigarh,Chandigarh,0
+Leh,Ladakh,0
+Dhar,Madhya Pradesh,0
+Khasi Hills East,Meghalaya,0
+Cuttack,Odisha,0
+Doda,Jammu and Kashmir,0
+Bongaigaon,Assam,0
+Mandya,Karnataka,0
+Balaghat,Madhya Pradesh,0
+Aizawl,Mizoram,0
+Cyber,Mizoram,0
+Pauri Garhwal,Uttarakhand,0
+Rajouri,Jammu and Kashmir,0
+Guntur,Andhra Pradesh,0
+Hamren,Assam,0
+South Goa,Goa,0
+Kannur Rural,Kerala,0
+Indore Rural,Madhya Pradesh,0
+Bangaon,West Bengal,0
+Kurung Kumey,Arunachal Pradesh,0
+Sheikhpura,Bihar,0
+Nayagarh,Odisha,0
+Ariyalur,Tamil Nadu,0
+Thoothukudi,Tamil Nadu,0
+North,Tripura,0
+Bidhannagar PC,West Bengal,0
+Rewari,Haryana,0
+Sonipat,Haryana,0
+Lawngtlai,Mizoram,0
+SAS Nagar,Punjab,0
+Hanumangarh,Rajasthan,0
+SOU,Assam,0
+Economic Offences Unit,Bihar,0
+GRP,Himachal Pradesh,0
+Neemuch,Madhya Pradesh,0
+Panna,Madhya Pradesh,0
+Moga,Punjab,0
+Munger,Bihar,0
+Vijayanagara,Karnataka,0
+Tuensang,Nagaland,0
+Nabarangpur,Odisha,0
+Rourkela,Odisha,0
+Udaipur,Rajasthan,0
+Thirunelveli,Tamil Nadu,0
+Purulia,West Bengal,0
+Dima Hasao,Assam,0
+Sirsa,Haryana,0
+Haveri,Karnataka,0
+Kanpur Outer,Uttar Pradesh,0
+Pithoragarh,Uttarakhand,0
+Tawang,Arunachal Pradesh,0
+Sibsagar,Assam,0
+Kanker,Chhattisgarh,0
+Bilaspur,Himachal Pradesh,0
+Kinnaur,Himachal Pradesh,0
+Kaushambi,Uttar Pradesh,0
+Almora,Uttarakhand,0
+West Godavari,Andhra Pradesh,0
+Kabirdham,Chhattisgarh,0
+Rajnandgaon,Chhattisgarh,0
+Ambala,Haryana,0
+Khiri,Uttar Pradesh,0
+Gir Somnath,Gujarat,0
+Junagadh,Gujarat,0
+Surendranagar,Gujarat,0
+Chikkaballapura,Karnataka,0
+Vidisha,Madhya Pradesh,0
+Jagityal,Telangana,0
+Alirajpur,Madhya Pradesh,0
+Katni,Madhya Pradesh,0
+Special Task Force,Punjab,0
+Madhepura,Bihar,0
+Nagapattinam,Tamil Nadu,0
+CICE Kashmir,Jammu and Kashmir,0
+Guwahati City,Assam,0
+Jamui,Bihar,0
+Kasargod,Kerala,0
+Lower Siang,Arunachal Pradesh,0
+Barpeta,Assam,0
+Anti Terrorist Squad,Bihar,0
+Pakur,Jharkhand,0
+Dindigul,Tamil Nadu,0
+Mandi,Himachal Pradesh,0
+Kalaburgi,Karnataka,0
+Nandurbar,Maharashtra,0
+Chengalpattu,Tamil Nadu,0
+Mau,Uttar Pradesh,0
+Awantipora,Jammu and Kashmir,0
+Sonitpur,Assam,0
+Gorakhpur,Uttar Pradesh,0
+Baruipur Police,West Bengal,0
+EOW Jammu,Jammu and Kashmir,0
+Motihari,Bihar,0
+Mon,Nagaland,0
+Rajanna Siricilla,Telangana,0
+Hojai,Assam,0
+Amritsar Rural,Punjab,0
+Kalimpong,West Bengal,0
+Rohini,Delhi,0
+Leparada,Arunachal Pradesh,0
+Banka,Bihar,0
+Mysuru District,Karnataka,0
+Sidhi,Madhya Pradesh,0
+Niwari,Madhya Pradesh,0
+Garo Hills South,Meghalaya,0
+Railway Trichy,Tamil Nadu,0
+Purnea,Bihar,0
+Vadodara Rural,Gujarat,0
+Jamtara,Jharkhand,0
+Mulug,Telangana,0
+Porbandar,Gujarat,0
+Hansi,Haryana,0
+Wayanadu,Kerala,0
+Jhunjhunu,Rajasthan,0
+Pratapgarh,Rajasthan,0
+Tonk,Rajasthan,0
+Banda,Uttar Pradesh,0
+Jammu,Jammu and Kashmir,0
+Khunti,Jharkhand,0
+Meerut,Uttar Pradesh,0
+Yamunanagar,Haryana,0
+Sehore,Madhya Pradesh,0
+Gadchiroli,Maharashtra,0
+Jajpur,Odisha,0
+Bureau of Investigation,Punjab,0
+Medak,Telangana,0
+Howrah GRP,West Bengal,0
+Baramulla,Jammu and Kashmir,0
+CID,Assam,0
+Balodbazar,Chhattisgarh,0
+Kaithal,Haryana,0
+Mahendergarh,Haryana,0
+Mandla,Madhya Pradesh,0
+Dausa,Rajasthan,0
+Siliguri PC,West Bengal,0
+Kheda,Gujarat,0
+Kupwara,Jammu and Kashmir,0
+Surajpur,Chhattisgarh,0
+Charkhi Dadri,Haryana,0
+Kota City,Rajasthan,0
+Palakkad,Kerala,0
+Agar,Madhya Pradesh,0
+Gwalior,Madhya Pradesh,0
+Bhopal Rural,Madhya Pradesh,0
+Rayagada,Odisha,0
+Barasat,West Bengal,0
+Vigilance,Delhi,0
+Nandyal,Andhra Pradesh,0
+Chennai,Tamil Nadu,0
+Virudhunagar,Tamil Nadu,0
+GRP,Tripura,0
+South,Tripura,0
+Mainpuri,Uttar Pradesh,0
+Budgam,Jammu and Kashmir,0
+Arwal,Bihar,0
+Serchhip,Mizoram,0
+Pali,Rajasthan,0
+Dakshina Kannada,Karnataka,0
+Harda,Madhya Pradesh,0
+Karur,Tamil Nadu,0
+Sangareddy,Telangana,0
+Diamond Harbour Police,West Bengal,0
+Nilgiris,Tamil Nadu,0
+Villupuram,Tamil Nadu,0
+Malda,West Bengal,0
+North-East,Delhi,0
+Sawai Madhopur,Rajasthan,0
+Alipurduar,West Bengal,0
+Outer North,Delhi,0
+Shiyomi,Arunachal Pradesh,0
+Charaideo,Assam,0
+Tapi,Gujarat,0
+Cyber Vadodara Range,Gujarat,0
+Sirohi,Rajasthan,0
+Namakkal,Tamil Nadu,0
+North,Delhi,0
+Dindori,Madhya Pradesh,0
+Jalgaon,Maharashtra,0
+Garo Hills South West,Meghalaya,0
+Karimnagar Commissionerate,Telangana,0
+North-West,Delhi,0
+Samba,Jammu and Kashmir,0
+Jalandhar Rural,Punjab,0
+Ganganagar,Rajasthan,0
+Bengaluru City,Karnataka,3
+Nagpur Commr.,Maharashtra,2
+CID,Manipur,0
+Wokha,Nagaland,0
+Baran,Rajasthan,0
+Salem,Tamil Nadu,0
+Chaibasa,Jharkhand,0
+Chikkamagaluru,Karnataka,0
+Malappuram,Kerala,0
+Aurangabad Rural,Maharashtra,0
+Tengnoupal,Manipur,0
+Bolangir,Odisha,0
+Kushi Nagar,Uttar Pradesh,0
+Sealdah GRP,West Bengal,0
+Sopore,Jammu and Kashmir,0
+Karaikal,Puducherry,0
+CID Crime,Gujarat,0
+Jhalawar,Rajasthan,0
+Lucknow Commissionarate,Uttar Pradesh,0
+Siliguri GRP,West Bengal,0
+Kachchh East(G),Gujarat,0
+Tiruppur,Tamil Nadu,0
+Fazilka,Punjab,0
+Agra,Uttar Pradesh,0
+Sitapur,Uttar Pradesh,0
+IGI Airport,Delhi,0
+South,Delhi,0
+Kra Dadi,Arunachal Pradesh,0
+Chirang,Assam,0
+Majuli,Assam,0
+Ferozepur,Punjab,0
+Champawat,Uttarakhand,0
+Shahjahanpur,Uttar Pradesh,0
+Sitamarhi,Bihar,0
+Trivandrum Commr.,Kerala,0
+Kohima,Nagaland,0
+Nalbari,Assam,0
+Patna Railway,Bihar,0
+Puri,Odisha,0
+Asansol-Durgapur PC,West Bengal,0
+Islampur,West Bengal,0
+EOW,Delhi,0
+Kamrup,Assam,0
+Lahaul & Spiti,Himachal Pradesh,0
+South-East,Delhi,0
+Sri Sathya Sai,Andhra Pradesh,0
+Korba,Chhattisgarh,0
+Khargone,Madhya Pradesh,0
+Longding,Arunachal Pradesh,0
+Begusarai,Bihar,0
+Irrigation & Power,Haryana,0
+Shimla,Himachal Pradesh,0
+Crime Branch,Kerala,0
+Chhindwara,Madhya Pradesh,0
+Ludhiana Rural,Punjab,0
+GRP Jodhpur,Rajasthan,0
+Dewas,Madhya Pradesh,0
+CID CB,Odisha,0
+Jamnagar,Gujarat,0
+Churachandpur,Manipur,0
+Erode,Tamil Nadu,0
+Pudukottai,Tamil Nadu,0
+Ashok Nagar,Madhya Pradesh,0
+Handwara,Jammu and Kashmir,0
+Satna,Madhya Pradesh,0
+Garo Hills North,Meghalaya,0
+Khanna,Punjab,0
+Nagaur,Rajasthan,0
+Udhamsingh Nagar,Uttarakhand,0
+BIEO,Assam,0
+Baksa,Assam,0
+Raigarh,Chhattisgarh,0
+Sarguja,Chhattisgarh,0
+Mehsana,Gujarat,0
+Thoubal,Manipur,0
+SSB,Rajasthan,0
+Prakasam,Andhra Pradesh,0
+Tinsukia,Assam,0
+Fatehabad,Haryana,0
+Sundargarh,Odisha,0
+Uttarkashi,Uttarakhand,0
+Dibrugarh,Assam,0
+Simdega,Jharkhand,0
+Mokokchung,Nagaland,0
+Varanasi Commissionarate,Uttar Pradesh,0
+Nagaon,Assam,0
+Cyber Border Range,Gujarat,0
+Bathinda,Punjab,0
+Kanpur Commissionarate,Uttar Pradesh,0
+Barmer,Rajasthan,0
+East,Delhi,0
+STF,Assam,0
+Bhojpur,Bihar,0
+Shimoga,Karnataka,0
+Gangtok (East),Sikkim,0
+Kasganj,Uttar Pradesh,0
+Kulgam,Jammu and Kashmir,0
+Alluri Sitharama Raju,Andhra Pradesh,0
+Mungali,Chhattisgarh,0
+Hassan,Karnataka,0
+Ri-Bhoi,Meghalaya,0
+Hnahthial,Mizoram,0
+Gyalshing (West),Sikkim,0
+Railway Chennai,Tamil Nadu,0
+Sambhal,Uttar Pradesh,0
+New Delhi,Delhi,0
+RAILWAY,Delhi,0
+Gadag,Karnataka,0
+Belagavi City,Karnataka,0
+Thane Rural,Maharashtra,0
+Sukma,Chhattisgarh,0
+Cyber Panchmahal Range,Gujarat,0
+Ernakulam Rural,Kerala,0
+Mumbai Railway,Maharashtra,0
+Srinagar,Jammu and Kashmir,0
+Pakkessang,Arunachal Pradesh,0
+Davanagere,Karnataka,0
+Parbhani,Maharashtra,0
+Dimapur,Nagaland,0
+Tehri Garhwal,Uttarakhand,0
+Reasi,Jammu and Kashmir,0
+Hailakandi,Assam,0
+Surat City,Gujarat,0
+Shajapur,Madhya Pradesh,0
+Khasi Hills South West,Meghalaya,0
+Darjeeling,West Bengal,0
+Balrampur,Chhattisgarh,0
+Cyber Junagadh Range,Gujarat,0
+South-West,Delhi,0
+Kachchh West(B),Gujarat,0
+Jhajjar,Haryana,0
+Bokaro,Jharkhand,0
+Ujjain,Madhya Pradesh,0
+Nasik Commr.,Maharashtra,0
+Lucknow Grameen,Uttar Pradesh,0
+Saran,Bihar,0
+Chatra,Jharkhand,0
+Lakhimpur,Assam,0
+Pakyong (East),Sikkim,0
+Sivagangai,Tamil Nadu,0
+Thrissur Rural,Kerala,0
+Ganjam,Odisha,0
+Aurangabad,Bihar,0
+Latur,Maharashtra,0
+Garo Hills West,Meghalaya,0
+Phek,Nagaland,0
+Jaintia Hills East,Meghalaya,0
+Dungarpur,Rajasthan,0
+Tiruppur City,Tamil Nadu,0
+Jayashankar Bhupalpalli,Telangana,0
+Nainital,Uttarakhand,0
+Solan,Himachal Pradesh,0
+Pherzawl,Manipur,0
+Cuddalore,Tamil Nadu,0
+Thirunelveli City,Tamil Nadu,0
+Jhansi,Uttar Pradesh,0
+Kannauj,Uttar Pradesh,0
+Goalpara,Assam,0
+Dhanbad Railway,Jharkhand,0
+Sheopur,Madhya Pradesh,0
+Kolasib,Mizoram,0
+Malerkotla,Punjab,0
+Cyber Crime Kashmir,Jammu and Kashmir,0
+Janjgir,Chhattisgarh,0
+Khairagarh - Chhuikhadan-Gandai,Chhattisgarh,0
+YSR,Andhra Pradesh,0
+Bishnupur,Manipur,0
+Railways Jammu,Jammu and Kashmir,0
+EOW Kashmir,Jammu and Kashmir,0
+Kurukshetra,Haryana,0
+Zunheboto,Nagaland,0
+Jogulamba Gadwal,Telangana,0
+Nagpur Railway,Maharashtra,0
+GRP Ajmer,Rajasthan,0
+Jaipur Rural,Rajasthan,0
+Mirzapur,Uttar Pradesh,0
+Bhopal Commissionarate,Madhya Pradesh,0
+Morena,Madhya Pradesh,0
+Khurda,Odisha,0
+Other Units,Tamil Nadu,0
+Sidharthnagar,Uttar Pradesh,0
+Navsari,Gujarat,0
+Latehar,Jharkhand,0
+Thiruvarur,Tamil Nadu,0
+Nagarkurnool,Telangana,0
+Sonbhadra,Uttar Pradesh,0
+Kathua,Jammu and Kashmir,0
+Krishna,Andhra Pradesh,0
+Patan,Gujarat,0
+Lohardagga,Jharkhand,0
+SBS Nagar,Punjab,0
+Kallakurichi,Tamil Nadu,0
+Anantnag,Jammu and Kashmir,0
+Bajali,Assam,0
+Osmanabad,Maharashtra,0
+Saitual,Mizoram,0
+Golaghat,Assam,0
+Baragarh,Odisha,0
+Pratapgarh,Uttar Pradesh,0
+Lower Dibang Valley,Arunachal Pradesh,0
+Bhagalpur,Bihar,0
+Saharsa,Bihar,0
+Siwan,Bihar,0
+Noney,Manipur,0
+NRI Wing,Punjab,0
+Jaisalmer,Rajasthan,0
+Kanchipuram,Tamil Nadu,0
+Koriya,Chhattisgarh,0
+Cyber Rajkot Range,Gujarat,0
+Tumakuru,Karnataka,0
+Barnala,Punjab,0
+Wanaparthy,Telangana,0
+Jind,Haryana,0
+Angul,Odisha,0
+Nirmal,Telangana,0
+Basti,Uttar Pradesh,0
+Moradabad,Uttar Pradesh,0
+Soreng (West),Sikkim,0
+Dharmapuri,Tamil Nadu,0
+Bijnor,Uttar Pradesh,0
+Railways Katra,Jammu and Kashmir,0
+GRP,Assam,0
+Bhiwani,Haryana,0
+Kozhikode Commr.,Kerala,0
+Ahmednagar,Maharashtra,0
+Pune Railway,Maharashtra,0
+Mayurbhanj,Odisha,0
+SRP(Cuttack),Odisha,0
+Nalgonda,Telangana,0
+Lalitpur,Uttar Pradesh,0
+Dakshin Dinajpur,West Bengal,0
+Cachar,Assam,0
+Rajkot City,Gujarat,0
+Railways,Kerala,0
+Buldhana,Maharashtra,0
+Anti Narcotic Task Force Kashmir,Jammu and Kashmir,0
+Biswanath,Assam,0
+Jagdalpur,Chhattisgarh,0
+Burhanpur,Madhya Pradesh,0
+Chandrapur,Maharashtra,0
+Thanjavur,Tamil Nadu,0
+Jalpaiguri,West Bengal,0
+Dumka,Jharkhand,0
+Kannur City,Kerala,0
+Kollam Commr.,Kerala,0
+Faridkot,Punjab,0
+Kokrajhar,Assam,0
+Mahasamund,Chhattisgarh,0
+Kullu,Himachal Pradesh,0
+Palamu,Jharkhand,0
+Banaskantha,Gujarat,0
+Gurugram,Haryana,0
+Ramagundam Commissionerate,Telangana,0
+West,Tripura,0
+Kodagu,Karnataka,0
+Pune Commr.,Maharashtra,0
+Jaintia Hills West,Meghalaya,0
+Coochbehar,West Bengal,0
+CICE Jammu,Jammu and Kashmir,0
+Idukki,Kerala,0
+Nuapada,Odisha,0
+Sonepur,Odisha,0
+Hathras,Uttar Pradesh,0
+Central,Delhi,0
+Katihar Railway,Bihar,0
+Jabalpur,Madhya Pradesh,0
+Cyber Crime Cell,Madhya Pradesh,0
+Manendragarh-Chirmiri-Bharatpur,Chhattisgarh,0
+Dahod,Gujarat,0
+W.Rly Ahmedabad,Gujarat,0
+Badaun,Uttar Pradesh,0
+Howrah PC,West Bengal,0
+Kamle,Arunachal Pradesh,0
+Bemetra,Chhattisgarh,0
+Bengaluru District,Karnataka,0
+Koppal,Karnataka,0
+Coimbatore City,Tamil Nadu,0
+Howrah Rural,West Bengal,0
+Darbhanga,Bihar,0
+Mahisagar,Gujarat,0
+Panipat,Haryana,0
+Narsinghpur,Madhya Pradesh,0
+Mansa,Punjab,0
+Jaipur Crime,Rajasthan,0
+Ganderbal,Jammu and Kashmir,0
+Araria,Bihar,0
+Chamba,Himachal Pradesh,0
+Mira Bhayandar Vasai Virar Commr.,Maharashtra,0
+Longleng,Nagaland,0
+CP Ludhiana,Punjab,0
+Raibareilly,Uttar Pradesh,0
+Champhai,Mizoram,0
+Rudra Prayag,Uttarakhand,0
+Dr BR Ambedkar Konaseema,Andhra Pradesh,0
+Aurangabad Commr.,Maharashtra,0
+Hingoli,Maharashtra,0
+Washim,Maharashtra,0
+Cyber Cell,Meghalaya,0
+Chamoli,Uttarakhand,0
+East Godavari,Andhra Pradesh,0
+Navi Mumbai,Maharashtra,0
+Patna,Bihar,0
+Umaria,Madhya Pradesh,0
+Ranipet,Tamil Nadu,0
+Baghpat,Uttar Pradesh,0
+Anti Narcotic Task Force Jammu,Jammu and Kashmir,0
+Vadodara City,Gujarat,0
+Bhilwara,Rajasthan,0
+Mangaluru City,Karnataka,0
+Trivandrum Rural,Kerala,0
+Koraput,Odisha,0
+Jhargram,West Bengal,0
+Purba Bardhaman,West Bengal,0
+Banswara,Rajasthan,0
+Etah,Uttar Pradesh,0
+Crime Branch,Delhi,0
+Yavatmal,Maharashtra,0
+Jiribam,Manipur,0
+Fatehgarh,Uttar Pradesh,0
+Chhotaudepur,Gujarat,0
+Sangli,Maharashtra,0
+Jodhpur West,Rajasthan,0
+Gautambudh Nagar,Uttar Pradesh,0
+Mangan (North),Sikkim,0
+Hardoi,Uttar Pradesh,0
+Kolar,Karnataka,0
+Mahabubabad,Telangana,0
+Papum Pare City,Arunachal Pradesh,0
+Gandhinagar,Gujarat,0
+Nuh,Haryana,0
+Vijayapura,Karnataka,0
+Bhiwadi,Rajasthan,0
+Tambaram,Tamil Nadu,0
+Mathura,Uttar Pradesh,0
+Kalaburgi City,Karnataka,0
+Damoh,Madhya Pradesh,0
+Sambalpur,Odisha,0
+Tirupati,Andhra Pradesh,0
+Vaishali,Bihar,0
+Thane Commr.,Maharashtra,0
+Fatehpur,Uttar Pradesh,0
+Ranaghat,West Bengal,0
+Dadra and Nagar Haveli,Dadra and Nagar Haveli and Daman and Diu,0
+Bapatla,Andhra Pradesh,0
+Bilaspur,Chhattisgarh,0
+Aurangabad Railway,Maharashtra,0
+Jaipur North,Rajasthan,0
+Chittoor,Andhra Pradesh,0
+Sahebganj,Jharkhand,0
+Raisen,Madhya Pradesh,0
+Sagar,Madhya Pradesh,0
+Wardha,Maharashtra,0
+Madurai,Tamil Nadu,0
+GRP,Uttarakhand,0
+Nicobar,Andaman and Nicobar Islands,0
